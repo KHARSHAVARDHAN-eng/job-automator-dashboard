@@ -1,366 +1,45 @@
 {
-  "generated_at": "2026-12-24T21:24:26.197716+00:00",
+  "generated_at": "2026-12-25T21:27:38.214472+00:00",
   "last_run": {
-    "run_id": "20261224T212312Z",
-    "run_at": "2026-12-24T21:23:12.711373+00:00",
-    "run_at_display": "2026-12-25 02:53 IST",
+    "run_id": "20261225T212555Z",
+    "run_at": "2026-12-25T21:25:55.144277+00:00",
+    "run_at_display": "2026-12-26 02:55 IST",
     "window_hours": 2.0,
     "window_label": "8:00 PM \u2013 10:00 PM IST (10:00 PM Slot, Last 2h)",
     "send_email": true,
-    "candidates_inspected": 84,
+    "candidates_inspected": 59,
     "stale_filtered": 0,
-    "already_seen_filtered": 9,
-    "blacklisted_filtered": 3,
+    "already_seen_filtered": 0,
+    "blacklisted_filtered": 4,
     "exp_rejected": 30,
-    "new_matches_count": 4,
+    "new_matches_count": 1,
     "min_ats_score": 80.0,
     "ready_count": 0,
-    "below_80_floor_count": 4
+    "below_80_floor_count": 1
   },
   "jobs": [
     {
-      "job_id": "832b460863",
-      "run_id": "20261224T212312Z",
+      "job_id": "a5d1e7e00f",
+      "run_id": "20261225T212555Z",
       "window_label": "8:00 PM \u2013 10:00 PM IST (10:00 PM Slot, Last 2h)",
-      "title": "AI Internship",
-      "company": "ZenoTalent",
-      "location": "Remote (India)",
+      "title": "Software Development",
+      "company": "101 Innovations",
+      "location": "Bangalore",
       "employment_type": "Internship",
       "ppo_eligible": false,
       "applicants_label": "",
       "applicants_estimate": null,
-      "source_platform": "Unstop (6.9h)",
+      "source_platform": "Internshala (6.9h)",
       "watchlist_match": false,
-      "application_url": "https://unstop.com/internships/ai-internship-zenotalent-1888492",
-      "normalized_url": "https://unstop.com/internships/ai-internship-zenotalent-1888492",
+      "application_url": "https://internshala.com/internship/detail/software-development-internship-in-bangalore-at-101-innovations1798211804",
+      "normalized_url": "https://internshala.com/internship/detail/software-development-internship-in-bangalore-at-101-innovations1798211804",
       "track_code": "AIML",
       "track_label": "AI / ML Engineering",
-      "description": "ZenoTalent is hiring for AI Intern About the Company ZenoTalent is offering an opportunity to gain practical exposure to artificial intelligence within the information technology space. The internship is designed for freshers and college students who are keen to explore how AI concepts and tools can be applied to real-world challenges in a remote work environment. Responsibilities Support the exploration, development, and testing of AI-based ideas and solutions. Assist with research, data preparation, and analysis relevant to assigned projects. Collaborate with team members to document findings and communicate progress clearly. Contribute to improving project workflows and the quality of technical deliverables. Requirements Applicants should be freshers or college students interested in artificial intelligence and information technology. Bring curiosity, a willingness to learn, and thoughtful problem-solving skills. Be comfortable collaborating remotely and completing assigned work responsibly. No prior professional experience is required.\nSkills: Artificial Intelligence (AI), Research Skills, Data Interpretation, Problem Solving, Collaboration Skills, Engineering Students, Postgraduate, Undergraduate, Fresher",
+      "description": "Internship: Software Development at 101 Innovations | Location: Bangalore | Compensation: \u20b9 15,000 - 20,000 /month | Experience: 0 years / Internship | Posted: Few hours ago\nAbout the internship Key Responsibilities 1. Operations Automation Identify repetitive manual tasks across operations, procurement, inventory and order management. Develop scripts and tools to automate data collection, processing and reporting. Automate data transfers between Excel, Google Sheets, CSV files and business applications. Build automated dashboards and reports to track operational performance. Identify opportunities to reduce manual intervention and human errors. 2. Sales & Marketing Automation Automate daily data collection from Amazon, Flipkart and other sales channels. Develop tools to analyse sales, advertising performance, inventory and customer trends. Automate marketing reports and performance tracking. Explore automation opportunities in Google Ads, Meta Ads and CRM workflows. Develop scripts for customer communication, follow-ups and reminders. 3. AI & Process Improvement Explore opportunities to integrate AI tools and APIs into business workflows. Build simple AI-powered tools for data analysis, reporting and decision support. Identify areas where AI and automation can improve productivity. Research and implement suitable third-party APIs and software integrations. 4. Internal Tools & Development Develop small web applications, internal dashboards and utility tools. Write Python scripts, APIs and automation workflows. Maintain and improve existing automation systems. Document developed tools and workflows. Skill(s) required CSS HTML Java JavaScript MySQL Node.js Python Earn certifications in these skills Learn CSS Learn HTML Learn Java Learn Node.JS using Javascript Learn Software Testing using Javascript Learn MySQL Learn Node.JS Learn Python + 1 more skills Who can apply Only those candidates can apply who: 1. are available for full time (in-office) internship 2. can start the internship between 25th Dec'26 and 29th Jan'27 3. are available for duration of 3 months 4. have relevant skills and interests Other requirements Who Should Apply? \u2022 Students pursuing Computer Science, Information Technology, Electronics or related degrees. \u2022 Candidates who enjoy building things rather than just learning theory. \u2022 Individuals who can independently explore problems and come up with technical solutions. \u2022 Candidates interested in business automation, AI and practical software development. Perks Letter of recommendation Informal dress code 5 days a week Number of openings 1 About 101 Innovations 101 Innovations is an e-commerce seller. We have recently launched the brand RiverSoft. This is the first of its kind, a point-of-use water filter. We are an online-first company and are growing very fast. The company was founded by IIT-IIM alumni. Activity on Internshala Hiring since August 2019 28 opportunities posted 6 candidates hired Apply now Additional Questions \u00d7 Close Sign up to continue Candidate sign up Sign up/ Login with Google Sign up with Email OR Email Password First Name Last Name Sign up By continuing as a candidate, you agree to our Terms & Conditions and Privacy Policy . Already registered? Login Sign up to continue Candidate sign up Sign up/ Login with Google Sign up with Email OR Email Password First Name Last Name Sign up By continuing as a candidate, you agree to our Terms & Conditions and Privacy Policy . Already registered? Login\nSkills Required: CSS, HTML, Java, JavaScript, MySQL, Node.js, Python, Letter of recommendation, Informal dress code, 5 days a week",
       "technical_skills": [],
-      "posted_at_iso": "2026-12-24T18:11:15+00:00",
-      "posted_age_label": "3h 11m ago",
-      "alerted_at": "2026-12-24T21:23:12.711373+00:00",
-      "eligible": true,
-      "eligibility": {
-        "eligible": true,
-        "status": "UNCLEAR",
-        "checks": {
-          "graduation_year": {
-            "status": "UNCLEAR",
-            "ok": true,
-            "required": "Not explicitly stated in JD",
-            "candidate": "2027 (CGPA 8.43/10)",
-            "reason": "Graduation batch / CGPA not explicitly stated; verify 2027 batch compatibility"
-          },
-          "degree": {
-            "status": "PASS",
-            "ok": true,
-            "required": "B.Tech / B.E. / Bachelor's in CS/AI/Engineering",
-            "candidate": "B.Tech in Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
-            "reason": "Matches candidate degree (B.Tech in Computer Science and Engineering (Artificial Intelligence and Machine Learning))"
-          },
-          "experience": {
-            "status": "PASS",
-            "ok": true,
-            "required": "Intern / Fresher / Early-career / 0-1 YOE",
-            "candidate": "0-1 YOE (4-month Data Analyst internship / 2027 fresher)",
-            "reason": "Matches candidate experience (2027 fresher + 4-month Data Analyst internship)"
-          },
-          "location": {
-            "status": "PASS",
-            "ok": true,
-            "required": "Remote (India)",
-            "candidate": "Bengaluru (On-site/Hybrid) or Remote (India/Worldwide)",
-            "reason": "Matches candidate location (Remote (India))"
-          },
-          "availability": {
-            "status": "PASS",
-            "ok": true,
-            "required": "Internship / student-compatible availability",
-            "candidate": "Final-year B.Tech student (graduating 2027); available immediately with college NOC",
-            "reason": "Compatible with candidate immediate availability & college NOC"
-          }
-        },
-        "flags": []
-      },
-      "requirements_file": "tailored_resumes/ZenoTalent_AI_Internship_832b460863.requirements.json",
-      "ats_report": {
-        "score": 10.0,
-        "earned_weight": 3.0,
-        "total_weight": 30,
-        "must_count": 10,
-        "nice_count": 0,
-        "counts": {
-          "full_1_0": 1,
-          "half_0_5": 0,
-          "zero_0": 9
-        },
-        "formula": "100 x sum(weight x credit) / sum(weight)",
-        "computed_from": "pdftotext",
-        "requirements_file": "tailored_resumes/ZenoTalent_AI_Internship_832b460863.requirements.json",
-        "rows": [
-          {
-            "requirement": "machine learning",
-            "display": "Machine Learning",
-            "tier": "MUST",
-            "weight": 3,
-            "credit": 1.0,
-            "weighted_credit": 3.0,
-            "proof_section": "Project Bullet",
-            "proof_line": "\u2022 Built leakage-safe Pandas and Scikit-learn preprocessing pipelines with finite-shot quantum evaluation (1024/8192 shots), ROC-AUC/PR-AUC metrics, and automated pytest verification suites."
-          },
-          {
-            "requirement": "artificial intelligence (ai",
-            "display": "Artificial Intelligence (AI",
-            "tier": "MUST",
-            "weight": 3,
-            "credit": 0.0,
-            "weighted_credit": 0.0,
-            "proof_section": "Missing",
-            "proof_line": "\u2014 (not found in PDF)"
-          },
-          {
-            "requirement": "research skills",
-            "display": "Research Skills",
-            "tier": "MUST",
-            "weight": 3,
-            "credit": 0.0,
-            "weighted_credit": 0.0,
-            "proof_section": "Missing",
-            "proof_line": "\u2014 (not found in PDF)"
-          },
-          {
-            "requirement": "data interpretation",
-            "display": "Data Interpretation",
-            "tier": "MUST",
-            "weight": 3,
-            "credit": 0.0,
-            "weighted_credit": 0.0,
-            "proof_section": "Missing",
-            "proof_line": "\u2014 (not found in PDF)"
-          },
-          {
-            "requirement": "problem solving",
-            "display": "Problem Solving",
-            "tier": "MUST",
-            "weight": 3,
-            "credit": 0.0,
-            "weighted_credit": 0.0,
-            "proof_section": "Missing",
-            "proof_line": "\u2014 (not found in PDF)"
-          },
-          {
-            "requirement": "collaboration skills",
-            "display": "Collaboration Skills",
-            "tier": "MUST",
-            "weight": 3,
-            "credit": 0.0,
-            "weighted_credit": 0.0,
-            "proof_section": "Missing",
-            "proof_line": "\u2014 (not found in PDF)"
-          },
-          {
-            "requirement": "engineering students",
-            "display": "Engineering Students",
-            "tier": "MUST",
-            "weight": 3,
-            "credit": 0.0,
-            "weighted_credit": 0.0,
-            "proof_section": "Missing",
-            "proof_line": "\u2014 (not found in PDF)"
-          },
-          {
-            "requirement": "postgraduate",
-            "display": "Postgraduate",
-            "tier": "MUST",
-            "weight": 3,
-            "credit": 0.0,
-            "weighted_credit": 0.0,
-            "proof_section": "Missing",
-            "proof_line": "\u2014 (not found in PDF)"
-          },
-          {
-            "requirement": "undergraduate",
-            "display": "Undergraduate",
-            "tier": "MUST",
-            "weight": 3,
-            "credit": 0.0,
-            "weighted_credit": 0.0,
-            "proof_section": "Missing",
-            "proof_line": "\u2014 (not found in PDF)"
-          },
-          {
-            "requirement": "fresher",
-            "display": "Fresher",
-            "tier": "MUST",
-            "weight": 3,
-            "credit": 0.0,
-            "weighted_credit": 0.0,
-            "proof_section": "Missing",
-            "proof_line": "\u2014 (not found in PDF)"
-          }
-        ]
-      },
-      "requirements_report": {
-        "total_requirements": 10,
-        "matched": [],
-        "partially_matched": [
-          {
-            "requirement": "machine learning",
-            "display": "Machine Learning",
-            "priority": "general",
-            "adjacent_skills": [
-              "machine learning"
-            ],
-            "evidence": "Verified in master profile (project_pool.json / candidate_profile.json) outside the top selected projects on this 1-page cut."
-          }
-        ],
-        "missing": [
-          {
-            "requirement": "artificial intelligence (ai",
-            "display": "Artificial Intelligence (AI",
-            "priority": "responsibility",
-            "evidence": "Not present in master profile (candidate_profile.json / project_pool.json); omitted from resume to prevent fabrication."
-          },
-          {
-            "requirement": "research skills",
-            "display": "Research Skills",
-            "priority": "responsibility",
-            "evidence": "Not present in master profile (candidate_profile.json / project_pool.json); omitted from resume to prevent fabrication."
-          },
-          {
-            "requirement": "data interpretation",
-            "display": "Data Interpretation",
-            "priority": "responsibility",
-            "evidence": "Not present in master profile (candidate_profile.json / project_pool.json); omitted from resume to prevent fabrication."
-          },
-          {
-            "requirement": "problem solving",
-            "display": "Problem Solving",
-            "priority": "responsibility",
-            "evidence": "Not present in master profile (candidate_profile.json / project_pool.json); omitted from resume to prevent fabrication."
-          },
-          {
-            "requirement": "collaboration skills",
-            "display": "Collaboration Skills",
-            "priority": "responsibility",
-            "evidence": "Not present in master profile (candidate_profile.json / project_pool.json); omitted from resume to prevent fabrication."
-          },
-          {
-            "requirement": "engineering students",
-            "display": "Engineering Students",
-            "priority": "responsibility",
-            "evidence": "Not present in master profile (candidate_profile.json / project_pool.json); omitted from resume to prevent fabrication."
-          },
-          {
-            "requirement": "postgraduate",
-            "display": "Postgraduate",
-            "priority": "responsibility",
-            "evidence": "Not present in master profile (candidate_profile.json / project_pool.json); omitted from resume to prevent fabrication."
-          },
-          {
-            "requirement": "undergraduate",
-            "display": "Undergraduate",
-            "priority": "responsibility",
-            "evidence": "Not present in master profile (candidate_profile.json / project_pool.json); omitted from resume to prevent fabrication."
-          },
-          {
-            "requirement": "fresher",
-            "display": "Fresher",
-            "priority": "responsibility",
-            "evidence": "Not present in master profile (candidate_profile.json / project_pool.json); omitted from resume to prevent fabrication."
-          }
-        ],
-        "counts": {
-          "matched": 0,
-          "partially_matched": 1,
-          "missing": 9
-        },
-        "summary_text": "Matched: 0 | Partially Matched: 1 | Missing: 9 (Total: 10)"
-      },
-      "base_ats_score": 10.0,
-      "ats_score": 10.0,
-      "jd_coverage_pct": 0,
-      "verified_match_pct": 0,
-      "raw_jd_keyword_count": 10,
-      "jd_denominator_used": 15,
-      "ats_target_floor": 80.0,
-      "meets_jd_sanity_gate": false,
-      "unowned_missing_keywords": [
-        "artificial intelligence (ai",
-        "research skills",
-        "data interpretation",
-        "problem solving",
-        "collaboration skills",
-        "engineering students",
-        "postgraduate",
-        "undergraduate",
-        "fresher"
-      ],
-      "meets_80_gate": false,
-      "ats_gate_status": "below_80_floor",
-      "ready_for_apply": false,
-      "synonym_alignment_retries": 0,
-      "matched_keywords": [
-        "machine learning"
-      ],
-      "partially_matched_keywords": [],
-      "missing_keywords": [
-        "artificial intelligence (ai",
-        "research skills",
-        "data interpretation",
-        "problem solving",
-        "collaboration skills",
-        "engineering students",
-        "postgraduate",
-        "undergraduate",
-        "fresher"
-      ],
-      "section_coverage": {
-        "summary_keywords": [],
-        "skills_keywords": [],
-        "projects_keywords": [],
-        "experience_keywords": [],
-        "skills_and_projects_verified": [],
-        "all_summary_pct": 0,
-        "all_skills_pct": 0,
-        "all_projects_pct": 0,
-        "summary_verified_pct": 0,
-        "skills_verified_pct": 0,
-        "projects_verified_pct": 0,
-        "skills_and_projects_verified_pct": 0
-      },
-      "pdf_download_url": "https://KHARSHAVARDHAN-eng.github.io/job-automator-dashboard/tailored_resumes/ZenoTalent_AI_Internship_832b460863.pdf",
-      "pdf_view_url": "https://KHARSHAVARDHAN-eng.github.io/job-automator-dashboard/tailored_resumes/ZenoTalent_AI_Internship_832b460863.pdf?view=1",
-      "latex_code": "\\documentclass[10pt,a4paper]{article}\n\\usepackage[top=0.42in,bottom=0.42in,left=0.48in,right=0.48in]{geometry}\n\\usepackage{enumitem}\n\\usepackage{titlesec}\n\\usepackage{hyperref}\n\\ifdefined\\XeTeXrevision\n  \\usepackage{fontspec}\n  \\setmainfont{lmroman10-regular.otf}[\n    BoldFont=lmroman10-bold.otf,\n    ItalicFont=lmroman10-italic.otf,\n    BoldItalicFont=lmroman10-bolditalic.otf,\n    Ligatures={TeX,NoCommon}\n  ]\n  \\setmonofont{lmmono10-regular.otf}[Scale=0.92]\n\\else\n  \\usepackage{lmodern}\n  \\usepackage[T1]{fontenc}\n  \\input{glyphtounicode}\n  \\pdfgentounicode=1\n\\fi\n\n\\hypersetup{colorlinks=true, urlcolor=black}\n\\pagestyle{empty}\n\\emergencystretch=2em\n\\hyphenpenalty=5000\n\\exhyphenpenalty=5000\n\\setlength{\\parindent}{0pt}\n\\setlength{\\parskip}{0pt}\n\\AtBeginDocument{\\fontsize{9.5pt}{11.2pt}\\selectfont}\n\n\\titleformat{\\section}{\\bfseries\\normalsize\\uppercase}{}{0pt}{}[\\titlerule]\n\\titlespacing*{\\section}{0pt}{5pt plus 1fill}{2.5pt}\n\\setlist[itemize]{leftmargin=14pt, itemsep=1.2pt, topsep=2pt, parsep=0pt, partopsep=0pt}\n\\newcommand{\\projheader}[3]{\\noindent\\textbf{#1} \\hfill \\if\\relax\\detokenize{#2}\\relax\\textit{#3}\\else\\href{#2}{\\textit{#3}}\\fi}\n\n\\begin{document}\n\n\\begin{center}\n    {\\Large \\textbf{K HARSHAVARDHAN}}\\\\[-1pt]\n    +91-6363983252 \\quad -- \\quad \\href{mailto:kharshavardhanBTECH23@ced.alliance.edu.in}{kharshavardhanBTECH23@ced.alliance.edu.in} \\quad -- \\quad \\href{mailto:harshahvk2005@gmail.com}{harshahvk2005@gmail.com}\\\\[-1pt]\n    LinkedIn: \\href{https://www.linkedin.com/in/harshavardhan-katabatthina/}{linkedin.com/in/harshavardhan-katabatthina} \\quad -- \\quad GitHub: \\href{https://github.com/KHARSHAVARDHAN-eng}{github.com/KHARSHAVARDHAN-eng}\n\\end{center}\n\n\\section*{Professional Summary}\nFinal-year B.Tech Computer Science and Engineering (AI \\& ML) candidate at Alliance University (CGPA 8.43) targeting AI Internship at ZenoTalent with focus on full-stack AI and analytical systems. Experienced shipping production RAG pipelines, transformer fine-tuning, and multi-tenant workflows using Python, PyTorch, FastAPI, React, Qdrant, and LangChain, backed by systematic pytest validation.\n\n\\section*{Technical Skills}\n\\textbf{Programming:} Python, Java, SQL, TypeScript, SAS\\\\\n\\textbf{AI \\& ML:} PyTorch, Transformers, LoRA, QLoRA, PEFT, Hugging Face, LangChain, LangGraph, RAG, Qdrant, Scikit-learn, vLLM\\\\\n\\textbf{Backend \\& APIs:} FastAPI, React, REST APIs, Pydantic v2, SQLAlchemy, Sentence Transformers, Quantization, bitsandbytes\\\\\n\\textbf{Databases:} PostgreSQL, Qdrant, Redis, SQLite, Alembic Migrations\\\\\n\\textbf{Cloud, DevOps \\& Testing:} CI/CD, Docker, GitHub Actions, MLflow, Prometheus, OpenTelemetry, Playwright, pytest, Git\n\n\\section*{Projects}\n\\projheader{Fine-Tune, Optimize \\& Serve a Small Language Model}{}{PyTorch, LoRA, QLoRA}\n\\begin{itemize}\n    \\item Implemented scaled dot-product self-attention from scratch in PyTorch with deterministic pytest unit assertions verifying mask shapes, numerical stability, and gradient propagation.\n    \\item Fine-tuned pretrained open-weights language models via LoRA, QLoRA, and PEFT with bitsandbytes 4-bit quantization, benchmarking zero-shot, few-shot, and adapted evaluation splits.\n    \\item Profiled quantized versus FP16 variants across inference latency, token throughput, and VRAM footprint, logging hyperparameters, evaluation artifacts, and failure modes in MLflow.\n    \\item Containerized a FastAPI inference service in Docker with CI/CD quality gates and optional vLLM serving, ensuring schema-validated outputs under automated regression tests.\n\\end{itemize}\n\n\\projheader{Mini Deep Learning Training Framework}{}{Python, NumPy, Autograd, CNNs}\n\\begin{itemize}\n    \\item Built a modular deep learning framework in Python and NumPy featuring computation graphs, reverse-mode autograd, broadcasting-aware tensor operations, and gradient accumulation.\n    \\item Implemented dense, 2D convolution, normalization, activation, and cross-entropy loss modules, verifying analytical backward passes against numerical finite-difference gradient checks.\n    \\item Engineered SGD with momentum, Adam optimizers, and batched DataLoader pipelines, training CNN architectures on MNIST with convergence benchmarks matching PyTorch baselines.\n    \\item Automated operator and convergence regression suites in pytest to enforce numerical correctness, loss monotonicity, and deterministic reproducibility across git commits.\n\\end{itemize}\n\n\\projheader{Quantum Fraud Detection (Capstone)}{https://github.com/KHARSHAVARDHAN-eng/CapstoneProject---DeepLearningV}{Python, Scikit-learn, Qiskit}\n\\begin{itemize}\n    \\item Benchmarked Quantum Support Vector Machines (QSVM with Pauli feature maps in Qiskit and PennyLane) against classical SVM and GBDT baselines on 284,807 imbalanced ULB credit card transactions.\n    \\item Built leakage-safe Pandas and Scikit-learn preprocessing pipelines with finite-shot quantum evaluation (1024/8192 shots), ROC-AUC/PR-AUC metrics, and automated pytest verification suites.\n\\end{itemize}\n\n\\section*{Experience}\n\\textbf{Data Analyst Intern} \\hfill \\textbf{4 Months}\n\\vspace{-2pt}\n\\begin{itemize}[topsep=0pt,itemsep=0.5pt]\n    \\item Executed data cleaning, multi-table dataset merges, and structured analytical reporting using SAS and PROC SQL.\n\\end{itemize}\n\n\\section*{Open Source Contributions}\n\\textbf{OpenHands:}\n\\vspace{-2pt}\n\\begin{itemize}[topsep=0pt,itemsep=0.5pt]\n    \\item Contributed a feature enabling newly added secrets to apply to active conversations without restarting; updated API and CI workflows.\n\\end{itemize}\n\\textbf{Apache HugeGraph Computer:}\n\\vspace{-2pt}\n\\begin{itemize}[topsep=0pt,itemsep=0.5pt]\n    \\item Contributed to incremental Rust modernization in graph-computing infrastructure and collaborated with maintainers through reviews.\n\\end{itemize}\n\\textbf{OpenTelemetry:}\n\\vspace{-2pt}\n\\begin{itemize}[topsep=0pt,itemsep=0.5pt]\n    \\item Contributed a Solaris/AMD64 platform configuration update involving repository configuration and CI workflows.\n\\end{itemize}\n\n\\section*{Education}\n\\textbf{Alliance University} \\hfill \\textbf{2023--2027}\\\\\nB.Tech, Computer Science \\& Engineering (AI \\& ML) \\hfill \\textbf{CGPA: 8.43/10}\n\n\\section*{Achievements}\n\\textbf{Airtribe AI Agent Hackathon:} Winner / Shortlisted for an AI agent-based solution using ElevenLabs, demonstrating innovation and problem-solving.\\\\[2pt]\n\\textbf{LeetCode \\& Technical Events:} Solved 320+ data structures and algorithms problems on LeetCode in Java, strengthening debugging and optimization fundamentals.\n\n\\end{document}\n",
-      "pdf_filename": "",
-      "tailored_pdf_filename": "ZenoTalent_AI_Internship_832b460863.pdf",
-      "tailored_pdf_path": "tailored_resumes/ZenoTalent_AI_Internship_832b460863.pdf",
-      "pdf_pages": 1,
-      "application_status": "Pending"
-    },
-    {
-      "job_id": "09c91c128d",
-      "run_id": "20261224T212312Z",
-      "window_label": "8:00 PM \u2013 10:00 PM IST (10:00 PM Slot, Last 2h)",
-      "title": "Custom Software Engineer",
-      "company": "Accenture in India",
-      "location": "Bengaluru, Karnataka, India",
-      "employment_type": "Internship / Entry",
-      "ppo_eligible": false,
-      "applicants_label": "Be among the first 25 applicants",
-      "applicants_estimate": 25,
-      "source_platform": "LinkedIn Jobs (6.9h Live)",
-      "watchlist_match": false,
-      "application_url": "https://in.linkedin.com/jobs/view/custom-software-engineer-at-accenture-in-india-4506197249",
-      "normalized_url": "https://in.linkedin.com/jobs/view/custom-software-engineer-at-accenture-in-india-4506197249",
-      "track_code": "FDE",
-      "track_label": "Forward-Deployed / Full-Stack AI Engineering",
-      "description": "Project Role : Custom Software Engineer Project Role Description : Develop custom software solutions to design, code, and enhance components across systems or applications. Use modern frameworks and agile practices to deliver scalable, high-performing solutions tailored to specific business needs. Must have skills : Google Cloud Network Services Good to have skills : NA Minimum 0-2 Year(s) Of Experience Is Required Educational Qualification : Degree or equivalent Summary: As a Custom Software Engineer, a typical day involves creating tailored software solutions by designing, coding, and improving various components within systems or applications. The role requires working collaboratively within an agile environment, focusing on delivering scalable and efficient software that meets unique business requirements. This position emphasizes continuous development and enhancement of software products to support evolving organizational goals and client needs. Roles & Responsibilities: Expected to build knowledge and support the team. Participate in Problem Solving discussions. Collaborate with cross-functional teams to understand project requirements and contribute to solution design. Assist in testing and debugging software components to ensure quality and performance standards are met. Document development processes and maintain clear communication within the team. Engage in continuous learning to stay updated with emerging technologies and industry trends. Professional & Technical Skills: Must To Have Skills: Proficiency in Google Cloud Network Services. Experience with cloud infrastructure and network configuration within cloud environments. Understanding of network security principles and best practices. Familiarity with software development lifecycle and agile methodologies. Ability to troubleshoot and optimize network-related issues in cloud platforms. Additional Information: The candidate should have minimum 0-2 years of experience in Google Cloud Network Services. This position is based at our Bengaluru office. A Degree or equivalent is required.\nJob Criteria: Seniority level: Not Applicable | Employment type: Full-time | Industries: IT Services and IT Consulting",
-      "technical_skills": [],
-      "posted_at_iso": "2026-12-24T17:23:12.711373+00:00",
-      "posted_age_label": "4 hours ago",
-      "alerted_at": "2026-12-24T21:23:12.711373+00:00",
+      "posted_at_iso": "2026-12-25T15:16:44+00:00",
+      "posted_age_label": "6h 9m ago",
+      "alerted_at": "2026-12-25T21:25:55.144277+00:00",
       "eligible": true,
       "eligibility": {
         "eligible": true,
@@ -390,609 +69,57 @@
           "location": {
             "status": "PASS",
             "ok": true,
-            "required": "Bengaluru, Karnataka, India",
+            "required": "Bangalore",
             "candidate": "Bengaluru (On-site/Hybrid) or Remote (India/Worldwide)",
-            "reason": "Matches candidate location (Bengaluru, Karnataka, India)"
+            "reason": "Matches candidate location (Bangalore)"
           },
-          "availability": {
-            "status": "UNCLEAR",
+          "dates": {
+            "status": "PASS",
             "ok": true,
-            "required": "Joining timeline / availability not explicitly stated",
+            "required": "3 months",
             "candidate": "Final-year B.Tech student (graduating 2027); available immediately with college NOC",
-            "reason": "Confirm start date, duration, college NOC acceptance, and paid compensation"
+            "reason": "Stated timeline (3 months) fits candidate immediate availability & 2027 schedule"
           }
         },
         "flags": []
       },
-      "requirements_file": "tailored_resumes/Accenture_in_India_Custom_Software_Engineer_09c91c128d.requirements.json",
+      "requirements_file": "tailored_resumes/101_Innovations_Software_Development_a5d1e7e00f.requirements.json",
       "ats_report": {
-        "score": 0.0,
-        "earned_weight": 0.0,
-        "total_weight": 9,
-        "must_count": 3,
+        "score": 50.0,
+        "earned_weight": 13.5,
+        "total_weight": 27,
+        "must_count": 9,
         "nice_count": 0,
         "counts": {
-          "full_1_0": 0,
-          "half_0_5": 0,
-          "zero_0": 3
-        },
-        "formula": "100 x sum(weight x credit) / sum(weight)",
-        "computed_from": "pdftotext",
-        "requirements_file": "tailored_resumes/Accenture_in_India_Custom_Software_Engineer_09c91c128d.requirements.json",
-        "rows": [
-          {
-            "requirement": "agile",
-            "display": "Agile",
-            "tier": "MUST",
-            "weight": 3,
-            "credit": 0.0,
-            "weighted_credit": 0.0,
-            "proof_section": "Missing",
-            "proof_line": "\u2014 (not found in PDF)"
-          },
-          {
-            "requirement": "cross-functional",
-            "display": "Cross-Functional Collaboration",
-            "tier": "MUST",
-            "weight": 3,
-            "credit": 0.0,
-            "weighted_credit": 0.0,
-            "proof_section": "Missing",
-            "proof_line": "\u2014 (not found in PDF)"
-          },
-          {
-            "requirement": "debugging",
-            "display": "Debugging",
-            "tier": "MUST",
-            "weight": 3,
-            "credit": 0.0,
-            "weighted_credit": 0.0,
-            "proof_section": "Missing",
-            "proof_line": "\u2014 (not found in PDF)"
-          }
-        ]
-      },
-      "requirements_report": {
-        "total_requirements": 3,
-        "matched": [
-          {
-            "requirement": "debugging",
-            "display": "Debugging",
-            "priority": "responsibility",
-            "evidence": "Achievements: debugging and optimization fundamentals."
-          }
-        ],
-        "partially_matched": [],
-        "missing": [
-          {
-            "requirement": "agile",
-            "display": "Agile",
-            "priority": "required",
-            "evidence": "Not present in master profile (candidate_profile.json / project_pool.json); omitted from resume to prevent fabrication."
-          },
-          {
-            "requirement": "cross-functional",
-            "display": "Cross-Functional Collaboration",
-            "priority": "responsibility",
-            "evidence": "Not present in master profile (candidate_profile.json / project_pool.json); omitted from resume to prevent fabrication."
-          }
-        ],
-        "counts": {
-          "matched": 1,
-          "partially_matched": 0,
-          "missing": 2
-        },
-        "summary_text": "Matched: 1 | Partially Matched: 0 | Missing: 2 (Total: 3)"
-      },
-      "base_ats_score": 0.0,
-      "ats_score": 0.0,
-      "jd_coverage_pct": 7,
-      "verified_match_pct": 100,
-      "raw_jd_keyword_count": 3,
-      "jd_denominator_used": 15,
-      "ats_target_floor": 80.0,
-      "meets_jd_sanity_gate": false,
-      "unowned_missing_keywords": [
-        "agile",
-        "cross-functional"
-      ],
-      "meets_80_gate": false,
-      "ats_gate_status": "below_80_floor",
-      "ready_for_apply": false,
-      "synonym_alignment_retries": 0,
-      "matched_keywords": [],
-      "partially_matched_keywords": [],
-      "missing_keywords": [
-        "agile",
-        "cross-functional",
-        "debugging"
-      ],
-      "section_coverage": {
-        "summary_keywords": [],
-        "skills_keywords": [],
-        "projects_keywords": [],
-        "experience_keywords": [],
-        "skills_and_projects_verified": [],
-        "all_summary_pct": 0,
-        "all_skills_pct": 0,
-        "all_projects_pct": 0,
-        "summary_verified_pct": 0,
-        "skills_verified_pct": 0,
-        "projects_verified_pct": 0,
-        "skills_and_projects_verified_pct": 0
-      },
-      "pdf_download_url": "https://KHARSHAVARDHAN-eng.github.io/job-automator-dashboard/tailored_resumes/Accenture_in_India_Custom_Software_Engineer_09c91c128d.pdf",
-      "pdf_view_url": "https://KHARSHAVARDHAN-eng.github.io/job-automator-dashboard/tailored_resumes/Accenture_in_India_Custom_Software_Engineer_09c91c128d.pdf?view=1",
-      "latex_code": "\\documentclass[10pt,a4paper]{article}\n\\usepackage[top=0.42in,bottom=0.42in,left=0.48in,right=0.48in]{geometry}\n\\usepackage{enumitem}\n\\usepackage{titlesec}\n\\usepackage{hyperref}\n\\ifdefined\\XeTeXrevision\n  \\usepackage{fontspec}\n  \\setmainfont{lmroman10-regular.otf}[\n    BoldFont=lmroman10-bold.otf,\n    ItalicFont=lmroman10-italic.otf,\n    BoldItalicFont=lmroman10-bolditalic.otf,\n    Ligatures={TeX,NoCommon}\n  ]\n  \\setmonofont{lmmono10-regular.otf}[Scale=0.92]\n\\else\n  \\usepackage{lmodern}\n  \\usepackage[T1]{fontenc}\n  \\input{glyphtounicode}\n  \\pdfgentounicode=1\n\\fi\n\n\\hypersetup{colorlinks=true, urlcolor=black}\n\\pagestyle{empty}\n\\emergencystretch=2em\n\\hyphenpenalty=5000\n\\exhyphenpenalty=5000\n\\setlength{\\parindent}{0pt}\n\\setlength{\\parskip}{0pt}\n\\AtBeginDocument{\\fontsize{9.5pt}{11.2pt}\\selectfont}\n\n\\titleformat{\\section}{\\bfseries\\normalsize\\uppercase}{}{0pt}{}[\\titlerule]\n\\titlespacing*{\\section}{0pt}{5pt plus 1fill}{2.5pt}\n\\setlist[itemize]{leftmargin=14pt, itemsep=1.2pt, topsep=2pt, parsep=0pt, partopsep=0pt}\n\\newcommand{\\projheader}[3]{\\noindent\\textbf{#1} \\hfill \\if\\relax\\detokenize{#2}\\relax\\textit{#3}\\else\\href{#2}{\\textit{#3}}\\fi}\n\n\\begin{document}\n\n\\begin{center}\n    {\\Large \\textbf{K HARSHAVARDHAN}}\\\\[-1pt]\n    +91-6363983252 \\quad -- \\quad \\href{mailto:kharshavardhanBTECH23@ced.alliance.edu.in}{kharshavardhanBTECH23@ced.alliance.edu.in} \\quad -- \\quad \\href{mailto:harshahvk2005@gmail.com}{harshahvk2005@gmail.com}\\\\[-1pt]\n    LinkedIn: \\href{https://www.linkedin.com/in/harshavardhan-katabatthina/}{linkedin.com/in/harshavardhan-katabatthina} \\quad -- \\quad GitHub: \\href{https://github.com/KHARSHAVARDHAN-eng}{github.com/KHARSHAVARDHAN-eng}\n\\end{center}\n\n\\section*{Professional Summary}\nFinal-year B.Tech Computer Science and Engineering (AI \\& ML) candidate at Alliance University (CGPA 8.43) targeting Custom Software Engineer at Accenture in India with focus on full-stack AI and analytical systems. Experienced shipping RAG copilots, analytics engines, and multi-tenant platforms with Python, TypeScript, FastAPI, React, Qdrant, LangChain, and PostgreSQL, backed by systematic pytest and Playwright testing.\n\n\\section*{Technical Skills}\n\\textbf{Programming:} Python, TypeScript, Java, SQL, SAS\\\\\n\\textbf{AI \\& ML:} RAG, LangChain, LangGraph, FastMCP, Pydantic AI, Sentence Transformers, Hugging Face, Qdrant, Tool Calling\\\\\n\\textbf{Backend \\& Frontend:} FastAPI, React, Next.js, Tailwind CSS, REST APIs, Pydantic v2, SQLAlchemy, OAuth, JWT, RBAC\\\\\n\\textbf{Databases:} PostgreSQL, Qdrant, Redis, SQLite, Alembic, Pandas, Data Validation, Reconciliation\\\\\n\\textbf{Cloud, DevOps \\& Testing:} Docker, Docker Compose, GitHub Actions, CI/CD, Prometheus, OpenTelemetry, Git Worktree, pytest, Playwright, Git\n\n\\section*{Projects}\n\\projheader{Custom MCP Server \\& Multi-Source Research/Ops Agent}{}{FastMCP, Pydantic AI}\n\\begin{itemize}\n    \\item Built a standardized MCP tool server (\\texttt{FastMCP}, Streamable HTTP) with strict Pydantic input validation, bearer-token auth, and injection-safe read/write PostgreSQL and documentation query layers.\n    \\item Engineered a planner-executor agent (\\texttt{Pydantic AI}, \\texttt{MCPToolset}) with payload pagination, context compaction, and strictly typed JSON/Markdown reporting, instrumented via OpenTelemetry/Logfire and validated with deterministic \\texttt{pytest} trajectory evals.\n\\end{itemize}\n\n\\projheader{ProjectHub -- Clean-Architecture PM Platform}{https://github.com/KHARSHAVARDHAN-eng/ProjectHub}{FastAPI, React}\n\\begin{itemize}\n    \\item Engineered a full-stack project management platform in FastAPI and React following Clean Architecture separation across OpenAPI routers, transactional services, and repository layers.\n    \\item Containerized backend and frontend services using Docker Compose with automated CI pipeline gates on GitHub Actions.\n\\end{itemize}\n\n\\projheader{Multi-Tenant Observability}{https://github.com/KHARSHAVARDHAN-eng/Multi-Tenant-Observability-and-Incident-Intelligence-Platform}{FastAPI, SQLAlchemy 2.0, Pydantic v2}\n\\begin{itemize}\n    \\item Engineered a telemetry ingestion backend in FastAPI, SQLAlchemy 2.0, Pydantic v2, and PostgreSQL for correlated log streams, metrics, and anomaly incident workflows.\n    \\item Designed strict tenant-isolation schemas using mandatory \\texttt{tenant\\_id} foreign keys (\\texttt{ON DELETE CASCADE}) and composite indexes on \\texttt{(tenant\\_id, timestamp)} and \\texttt{(tenant\\_id, status)}.\n    \\item Hardened access via salted SHA-256 \\texttt{X-API-Key} hashing, 404 anti-enumeration guards on cross-tenant lookups, and human-approved remediation with immutable audit logs.\n    \\item Verified zero cross-tenant leakage and API contract reliability via an automated pytest isolation suite covering batch ingestion, alert rules, and remediation approvals.\n\\end{itemize}\n\n\\section*{Experience}\n\\textbf{Data Analyst Intern} \\hfill \\textbf{4 Months}\n\\vspace{-2pt}\n\\begin{itemize}[topsep=0pt,itemsep=0.5pt]\n    \\item Executed data cleaning, multi-table dataset merges, and structured analytical reporting using SAS and PROC SQL.\n\\end{itemize}\n\n\\section*{Open Source Contributions}\n\\textbf{OpenHands:}\n\\vspace{-2pt}\n\\begin{itemize}[topsep=0pt,itemsep=0.5pt]\n    \\item Contributed a feature enabling newly added secrets to apply to active conversations without restarting; updated API and CI workflows.\n\\end{itemize}\n\\textbf{Apache HugeGraph Computer:}\n\\vspace{-2pt}\n\\begin{itemize}[topsep=0pt,itemsep=0.5pt]\n    \\item Contributed to incremental Rust modernization in graph-computing infrastructure and collaborated with maintainers through reviews.\n\\end{itemize}\n\\textbf{OpenTelemetry:}\n\\vspace{-2pt}\n\\begin{itemize}[topsep=0pt,itemsep=0.5pt]\n    \\item Contributed a Solaris/AMD64 platform configuration update involving repository configuration and CI workflows.\n\\end{itemize}\n\n\\section*{Education}\n\\textbf{Alliance University} \\hfill \\textbf{2023--2027}\\\\\nB.Tech, Computer Science \\& Engineering (AI \\& ML) \\hfill \\textbf{CGPA: 8.43/10}\n\n\\section*{Achievements}\n\\textbf{Airtribe AI Agent Hackathon:} Winner / Shortlisted for an AI agent-based solution using ElevenLabs, demonstrating innovation and problem-solving.\\\\[2pt]\n\\textbf{LeetCode \\& Technical Events:} Solved 320+ data structures and algorithms problems on LeetCode in Java, strengthening debugging and optimization fundamentals.\n\n\\end{document}\n",
-      "pdf_filename": "",
-      "tailored_pdf_filename": "Accenture_in_India_Custom_Software_Engineer_09c91c128d.pdf",
-      "tailored_pdf_path": "tailored_resumes/Accenture_in_India_Custom_Software_Engineer_09c91c128d.pdf",
-      "pdf_pages": 1,
-      "application_status": "Pending"
-    },
-    {
-      "job_id": "de744a3b9b",
-      "run_id": "20261224T212312Z",
-      "window_label": "8:00 PM \u2013 10:00 PM IST (10:00 PM Slot, Last 2h)",
-      "title": "AI/ML Computational Science Analyst",
-      "company": "Accenture in India",
-      "location": "Bengaluru, Karnataka, India",
-      "employment_type": "Internship / Entry",
-      "ppo_eligible": false,
-      "applicants_label": "42 applicants",
-      "applicants_estimate": 42,
-      "source_platform": "LinkedIn Jobs (6.9h Live)",
-      "watchlist_match": false,
-      "application_url": "https://in.linkedin.com/jobs/view/ai-ml-computational-science-analyst-at-accenture-in-india-4506192303",
-      "normalized_url": "https://in.linkedin.com/jobs/view/ai-ml-computational-science-analyst-at-accenture-in-india-4506192303",
-      "track_code": "AIML",
-      "track_label": "AI / ML Engineering",
-      "description": "Offering Description Demand Planning Analytics offering supporting the client's future-state demand planning across brand processes. The Accenture team delivers accurate, timely and controlled forecast execution, analytics, exception management and continuous improvement, operating within client-defined strategies, guardrails, thresholds and approval rights. The client retains final forecast sign-off. Process Description Demand planning process covering pre-season, carryover, long-range, new-product introduction and in-season forecasting, size profiling, demand segmentation, alert management and forecast-accuracy analysis, executed in Logility DP and Power BI in coordination with the retained Demand Planning team, Sales Planning, Commercial, Merchandising, Supply Planning and Finance. Skills Description 1+ years of demand planning, forecasting, S and OP or supply-chain analytics experience; internship or academic project experience may be considered. Foundational forecasting and forecast-accuracy knowledge, Microsoft Excel, Power BI, working knowledge of SAP, M3 and SharePoint. Ability to follow procedures, accept coaching and escalate issues promptly. What are you looking for? Demand Planning Analyst (entry level) to support forecast execution and data preparation under the guidance of senior team members, and support coordination with the retained Demand Planning team, Sales Planning, Commercial, Merchandising, Supply Planning and Finance. Bachelor's degree in Supply Chain, Operations, Business, Statistics, Economics, Engineering or a related discipline, or equivalent experience. Able to work within client guardrails, approvals and SLAs. Roles & Responsibilities Follow Demand Planning procedures, SOPs and the agreed RACI, and help keep SOPs and training materials current Collect, cleanse, normalize and validate demand planning inputs from approved data sources and document data-quality issues Calculate and report forecasting KPIs: forecast accuracy, WMAPE, bias, service level and cumulative forecast error Support 7-month and 3-month root-cause analysis; prepare accuracy reports, dashboards, sell-in and sell-through analysis Support review of statistical model performance and flag improvements; apply approved parameter changes after review, with client-owned methodology and algorithms retained Support client carryover forecasting, including item lists, historical sales, price and promotion inputs and approved best-fit models; execute Logility DP batch updates after review Check NetPosition supportability, flag exceptions and escalate to senior team members; final forecast sign-off is retained by the client Maintain new-style size profiles; monitor accuracy and execute approved batch updates after review Monitor Logility DP and Power BI alerts, perform first-level root-cause analysis, resolve standard exceptions within SLA and escalate above-threshold issues with facts, impact and recommendations Prepare normalized data for demand segmentation; apply the approved framework to classify and cluster SKUs and publish approved segments after review Support client pre-season forecasting and new-style setup, including initial size-profile seeding Value Add if you are proficient in? Logility Demand Planning and batch forecast updates Apparel, footwear, retail or seasonal style-color-size planning NetPosition, POS and sell-through analytics, promotional calendars, assortment plans, pre-books and first-buy processes Multi-brand or multi-region support (North America and EMEA) in a hybrid retained and shared-services model Sales and Operations Planning, SIOP, consensus forecasting, NPI post-mortems and forecast value add Process standardization, automation, predictive analytics or AI-enabled demand sensing\nJob Criteria: Seniority level: Not Applicable | Employment type: Full-time | Industries: IT Services and IT Consulting",
-      "technical_skills": [],
-      "posted_at_iso": "2026-12-24T17:23:12.711373+00:00",
-      "posted_age_label": "4 hours ago",
-      "alerted_at": "2026-12-24T21:23:12.711373+00:00",
-      "eligible": true,
-      "eligibility": {
-        "eligible": true,
-        "status": "UNCLEAR",
-        "checks": {
-          "graduation_year": {
-            "status": "UNCLEAR",
-            "ok": true,
-            "required": "Not explicitly stated in JD",
-            "candidate": "2027 (CGPA 8.43/10)",
-            "reason": "Graduation batch / CGPA not explicitly stated; verify 2027 batch compatibility"
-          },
-          "degree": {
-            "status": "PASS",
-            "ok": true,
-            "required": "B.Tech / B.E. / Bachelor's in CS/AI/Engineering",
-            "candidate": "B.Tech in Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
-            "reason": "Matches candidate degree (B.Tech in Computer Science and Engineering (Artificial Intelligence and Machine Learning))"
-          },
-          "experience": {
-            "status": "PASS",
-            "ok": true,
-            "required": "Intern / Fresher / Early-career / 0-1 YOE",
-            "candidate": "0-1 YOE (4-month Data Analyst internship / 2027 fresher)",
-            "reason": "Matches candidate experience (2027 fresher + 4-month Data Analyst internship)"
-          },
-          "location": {
-            "status": "PASS",
-            "ok": true,
-            "required": "Bengaluru, Karnataka, India",
-            "candidate": "Bengaluru (On-site/Hybrid) or Remote (India/Worldwide)",
-            "reason": "Matches candidate location (Bengaluru, Karnataka, India)"
-          },
-          "availability": {
-            "status": "UNCLEAR",
-            "ok": true,
-            "required": "Joining timeline / availability not explicitly stated",
-            "candidate": "Final-year B.Tech student (graduating 2027); available immediately with college NOC",
-            "reason": "Confirm start date, duration, college NOC acceptance, and paid compensation"
-          }
-        },
-        "flags": []
-      },
-      "requirements_file": "tailored_resumes/Accenture_in_India_AI_ML_Computational_Science_Analyst_de744a3b9b.requirements.json",
-      "ats_report": {
-        "score": 9.1,
-        "earned_weight": 3.0,
-        "total_weight": 33,
-        "must_count": 11,
-        "nice_count": 0,
-        "counts": {
-          "full_1_0": 0,
-          "half_0_5": 2,
-          "zero_0": 9
-        },
-        "formula": "100 x sum(weight x credit) / sum(weight)",
-        "computed_from": "pdftotext",
-        "requirements_file": "tailored_resumes/Accenture_in_India_AI_ML_Computational_Science_Analyst_de744a3b9b.requirements.json",
-        "rows": [
-          {
-            "requirement": "machine learning",
-            "display": "Machine Learning",
-            "tier": "MUST",
-            "weight": 3,
-            "credit": 0.5,
-            "weighted_credit": 1.5,
-            "proof_section": "Technical Skills",
-            "proof_line": "AI & ML: PyTorch, Transformers, LoRA, QLoRA, PEFT, Hugging Face, LangChain, LangGraph, RAG, Qdrant, Scikit-learn, vLLM"
-          },
-          {
-            "requirement": "root-cause analysis",
-            "display": "Root-Cause Analysis",
-            "tier": "MUST",
-            "weight": 3,
-            "credit": 0.0,
-            "weighted_credit": 0.0,
-            "proof_section": "Missing",
-            "proof_line": "\u2014 (not found in PDF)"
-          },
-          {
-            "requirement": "segmentation",
-            "display": "Segmentation",
-            "tier": "MUST",
-            "weight": 3,
-            "credit": 0.0,
-            "weighted_credit": 0.0,
-            "proof_section": "Missing",
-            "proof_line": "\u2014 (not found in PDF)"
-          },
-          {
-            "requirement": "forecasting",
-            "display": "Time-Series Forecasting",
-            "tier": "MUST",
-            "weight": 3,
-            "credit": 0.0,
-            "weighted_credit": 0.0,
-            "proof_section": "Missing",
-            "proof_line": "\u2014 (not found in PDF)"
-          },
-          {
-            "requirement": "algorithms",
-            "display": "Algorithms",
-            "tier": "MUST",
-            "weight": 3,
-            "credit": 0.0,
-            "weighted_credit": 0.0,
-            "proof_section": "Missing",
-            "proof_line": "\u2014 (not found in PDF)"
-          },
-          {
-            "requirement": "power bi",
-            "display": "Power BI",
-            "tier": "MUST",
-            "weight": 3,
-            "credit": 0.0,
-            "weighted_credit": 0.0,
-            "proof_section": "Missing",
-            "proof_line": "\u2014 (not found in PDF)"
-          },
-          {
-            "requirement": "sla",
-            "display": "SLA Tracking",
-            "tier": "MUST",
-            "weight": 3,
-            "credit": 0.0,
-            "weighted_credit": 0.0,
-            "proof_section": "Missing",
-            "proof_line": "\u2014 (not found in PDF)"
-          },
-          {
-            "requirement": "guardrails",
-            "display": "Guardrails",
-            "tier": "MUST",
-            "weight": 3,
-            "credit": 0.0,
-            "weighted_credit": 0.0,
-            "proof_section": "Missing",
-            "proof_line": "\u2014 (not found in PDF)"
-          },
-          {
-            "requirement": "statistics",
-            "display": "Statistics",
-            "tier": "MUST",
-            "weight": 3,
-            "credit": 0.5,
-            "weighted_credit": 1.5,
-            "proof_section": "Professional Summary",
-            "proof_line": "Final-year B.Tech Computer Science and Engineering (AI & ML) candidate at Alliance University (CGPA 8.43) targeting AI/ML Computational Science Analyst at Accenture in India with focus on SQL and experimentation analytics, predictive modeling and statistical validation. Experienced shipping production RAG pipelines, transformer fine-tuning, and multi-tenant workflows using Python, PyTorch, FastAPI, React, Qdrant, and LangChain, backed by systematic pytest validation."
-          },
-          {
-            "requirement": "excel",
-            "display": "Excel",
-            "tier": "MUST",
-            "weight": 3,
-            "credit": 0.0,
-            "weighted_credit": 0.0,
-            "proof_section": "Missing",
-            "proof_line": "\u2014 (not found in PDF)"
-          },
-          {
-            "requirement": "sap",
-            "display": "SAP",
-            "tier": "MUST",
-            "weight": 3,
-            "credit": 0.0,
-            "weighted_credit": 0.0,
-            "proof_section": "Missing",
-            "proof_line": "\u2014 (not found in PDF)"
-          }
-        ]
-      },
-      "requirements_report": {
-        "total_requirements": 11,
-        "matched": [
-          {
-            "requirement": "algorithms",
-            "display": "Algorithms",
-            "priority": "responsibility",
-            "evidence": "Achievements: LeetCode & Technical Events: Solved 320+ data structures and algorithms problems on LeetCode in Java, strengthening"
-          }
-        ],
-        "partially_matched": [
-          {
-            "requirement": "machine learning",
-            "display": "Machine Learning",
-            "priority": "general",
-            "adjacent_skills": [
-              "machine learning"
-            ],
-            "evidence": "Verified in master profile (project_pool.json / candidate_profile.json) outside the top selected projects on this 1-page cut."
-          },
-          {
-            "requirement": "segmentation",
-            "display": "Segmentation",
-            "priority": "responsibility",
-            "adjacent_skills": [
-              "cnn",
-              "deep learning"
-            ],
-            "evidence": "2D CNN deep learning architecture experience (no dedicated semantic segmentation model). [Present in verified master profile & compiled resume.]"
-          },
-          {
-            "requirement": "forecasting",
-            "display": "Time-Series Forecasting",
-            "priority": "responsibility",
-            "adjacent_skills": [
-              "forecasting"
-            ],
-            "evidence": "Verified in master profile (project_pool.json / candidate_profile.json) outside the top selected projects on this 1-page cut."
-          },
-          {
-            "requirement": "power bi",
-            "display": "Power BI",
-            "priority": "responsibility",
-            "adjacent_skills": [
-              "power bi"
-            ],
-            "evidence": "Verified in master profile (project_pool.json / candidate_profile.json) outside the top selected projects on this 1-page cut."
-          },
-          {
-            "requirement": "guardrails",
-            "display": "Guardrails",
-            "priority": "general",
-            "adjacent_skills": [
-              "sql injection",
-              "pydantic",
-              "human-in-the-loop"
-            ],
-            "evidence": "AST read-only SQL execution guards, Pydantic schema enforcement, and human-in-the-loop approval gates. [Present in verified master profile & compiled resume.]"
-          },
-          {
-            "requirement": "statistics",
-            "display": "Statistics",
-            "priority": "general",
-            "adjacent_skills": [
-              "statistics"
-            ],
-            "evidence": "Verified in master profile (project_pool.json / candidate_profile.json) outside the top selected projects on this 1-page cut."
-          },
-          {
-            "requirement": "excel",
-            "display": "Excel",
-            "priority": "general",
-            "adjacent_skills": [
-              "pandas",
-              "power bi",
-              "sql"
-            ],
-            "evidence": "Spreadsheet ingestion, Pandas analysis, Power BI dashboards, and XLSX/PDF exports in CampusPlacementAI (not advanced Excel/VBA). [Present in verified master profile & compiled resume.]"
-          }
-        ],
-        "missing": [
-          {
-            "requirement": "root-cause analysis",
-            "display": "Root-Cause Analysis",
-            "priority": "responsibility",
-            "evidence": "Not present in master profile (candidate_profile.json / project_pool.json); omitted from resume to prevent fabrication."
-          },
-          {
-            "requirement": "sla",
-            "display": "SLA Tracking",
-            "priority": "responsibility",
-            "evidence": "Not present in master profile (candidate_profile.json / project_pool.json); omitted from resume to prevent fabrication."
-          },
-          {
-            "requirement": "sap",
-            "display": "SAP",
-            "priority": "general",
-            "evidence": "Not present in master profile (candidate_profile.json / project_pool.json); omitted from resume to prevent fabrication."
-          }
-        ],
-        "counts": {
-          "matched": 1,
-          "partially_matched": 7,
-          "missing": 3
-        },
-        "summary_text": "Matched: 1 | Partially Matched: 7 | Missing: 3 (Total: 11)"
-      },
-      "base_ats_score": 9.1,
-      "ats_score": 9.1,
-      "jd_coverage_pct": 7,
-      "verified_match_pct": 20,
-      "raw_jd_keyword_count": 11,
-      "jd_denominator_used": 15,
-      "ats_target_floor": 80.0,
-      "meets_jd_sanity_gate": false,
-      "unowned_missing_keywords": [
-        "root-cause analysis",
-        "segmentation",
-        "sla",
-        "guardrails",
-        "excel",
-        "sap"
-      ],
-      "meets_80_gate": false,
-      "ats_gate_status": "below_80_floor",
-      "ready_for_apply": false,
-      "synonym_alignment_retries": 0,
-      "matched_keywords": [],
-      "partially_matched_keywords": [
-        "machine learning",
-        "statistics"
-      ],
-      "missing_keywords": [
-        "root-cause analysis",
-        "segmentation",
-        "forecasting",
-        "algorithms",
-        "power bi",
-        "sla",
-        "guardrails",
-        "excel",
-        "sap"
-      ],
-      "section_coverage": {
-        "summary_keywords": [],
-        "skills_keywords": [],
-        "projects_keywords": [],
-        "experience_keywords": [],
-        "skills_and_projects_verified": [],
-        "all_summary_pct": 0,
-        "all_skills_pct": 0,
-        "all_projects_pct": 0,
-        "summary_verified_pct": 0,
-        "skills_verified_pct": 0,
-        "projects_verified_pct": 0,
-        "skills_and_projects_verified_pct": 0
-      },
-      "pdf_download_url": "https://KHARSHAVARDHAN-eng.github.io/job-automator-dashboard/tailored_resumes/Accenture_in_India_AI_ML_Computational_Science_Analyst_de744a3b9b.pdf",
-      "pdf_view_url": "https://KHARSHAVARDHAN-eng.github.io/job-automator-dashboard/tailored_resumes/Accenture_in_India_AI_ML_Computational_Science_Analyst_de744a3b9b.pdf?view=1",
-      "latex_code": "\\documentclass[10pt,a4paper]{article}\n\\usepackage[top=0.42in,bottom=0.42in,left=0.48in,right=0.48in]{geometry}\n\\usepackage{enumitem}\n\\usepackage{titlesec}\n\\usepackage{hyperref}\n\\ifdefined\\XeTeXrevision\n  \\usepackage{fontspec}\n  \\setmainfont{lmroman10-regular.otf}[\n    BoldFont=lmroman10-bold.otf,\n    ItalicFont=lmroman10-italic.otf,\n    BoldItalicFont=lmroman10-bolditalic.otf,\n    Ligatures={TeX,NoCommon}\n  ]\n  \\setmonofont{lmmono10-regular.otf}[Scale=0.92]\n\\else\n  \\usepackage{lmodern}\n  \\usepackage[T1]{fontenc}\n  \\input{glyphtounicode}\n  \\pdfgentounicode=1\n\\fi\n\n\\hypersetup{colorlinks=true, urlcolor=black}\n\\pagestyle{empty}\n\\emergencystretch=2em\n\\hyphenpenalty=5000\n\\exhyphenpenalty=5000\n\\setlength{\\parindent}{0pt}\n\\setlength{\\parskip}{0pt}\n\\AtBeginDocument{\\fontsize{9.5pt}{11.2pt}\\selectfont}\n\n\\titleformat{\\section}{\\bfseries\\normalsize\\uppercase}{}{0pt}{}[\\titlerule]\n\\titlespacing*{\\section}{0pt}{5pt plus 1fill}{2.5pt}\n\\setlist[itemize]{leftmargin=14pt, itemsep=1.2pt, topsep=2pt, parsep=0pt, partopsep=0pt}\n\\newcommand{\\projheader}[3]{\\noindent\\textbf{#1} \\hfill \\if\\relax\\detokenize{#2}\\relax\\textit{#3}\\else\\href{#2}{\\textit{#3}}\\fi}\n\n\\begin{document}\n\n\\begin{center}\n    {\\Large \\textbf{K HARSHAVARDHAN}}\\\\[-1pt]\n    +91-6363983252 \\quad -- \\quad \\href{mailto:kharshavardhanBTECH23@ced.alliance.edu.in}{kharshavardhanBTECH23@ced.alliance.edu.in} \\quad -- \\quad \\href{mailto:harshahvk2005@gmail.com}{harshahvk2005@gmail.com}\\\\[-1pt]\n    LinkedIn: \\href{https://www.linkedin.com/in/harshavardhan-katabatthina/}{linkedin.com/in/harshavardhan-katabatthina} \\quad -- \\quad GitHub: \\href{https://github.com/KHARSHAVARDHAN-eng}{github.com/KHARSHAVARDHAN-eng}\n\\end{center}\n\n\\section*{Professional Summary}\nFinal-year B.Tech Computer Science and Engineering (AI \\& ML) candidate at Alliance University (CGPA 8.43) targeting AI/ML Computational Science Analyst at Accenture in India with focus on SQL and experimentation analytics, predictive modeling and statistical validation. Experienced shipping production RAG pipelines, transformer fine-tuning, and multi-tenant workflows using Python, PyTorch, FastAPI, React, Qdrant, and LangChain, backed by systematic pytest validation.\n\n\\section*{Technical Skills}\n\\textbf{Programming:} Python, Java, SQL, TypeScript, SAS\\\\\n\\textbf{AI \\& ML:} PyTorch, Transformers, LoRA, QLoRA, PEFT, Hugging Face, LangChain, LangGraph, RAG, Qdrant, Scikit-learn, vLLM\\\\\n\\textbf{Backend \\& APIs:} FastAPI, React, REST APIs, Pydantic v2, SQLAlchemy, Sentence Transformers, Quantization, bitsandbytes\\\\\n\\textbf{Databases:} PostgreSQL, Qdrant, Redis, SQLite, Alembic Migrations\\\\\n\\textbf{Cloud, DevOps \\& Testing:} Docker, GitHub Actions, CI/CD, MLflow, Prometheus, OpenTelemetry, Playwright, pytest, Git\n\n\\section*{Projects}\n\\projheader{OFF-AUTO -- Scheduled Job Discovery \\& AI Evaluator}{https://github.com/KHARSHAVARDHAN-eng/Off-auto}{Python, Pydantic}\n\\begin{itemize}\n    \\item Engineered a scheduled discovery, LLM match evaluation (\\texttt{google-genai}), and transactional email pipeline with Pydantic schemas and modular discovery, evaluator, and notifier stages.\n    \\item Automated hourly GitHub Actions workflows and verified retry/notification paths with pytest and \\texttt{pytest-mock} suites.\n\\end{itemize}\n\n\\projheader{Support Copilot}{https://github.com/KHARSHAVARDHAN-eng/Support-Copilot-with-Evals-and-Human-Approval}{FastAPI, React, TypeScript, LangChain}\n\\begin{itemize}\n    \\item Architected an enterprise RAG support platform in FastAPI, React, TypeScript, and LangChain, indexing PDF, DOCX, and TXT docs into Qdrant using 384-dimensional Sentence Transformers embeddings.\n    \\item Engineered multi-tenant PostgreSQL schemas with Alembic, Argon2id/JWT RBAC, Redis rate limiting, and human-in-the-loop escalation triggers backed by immutable audit logs.\n    \\item Evaluated retrieval and generation quality across 105 benchmark cases spanning 15 RAG categories, tracking Precision@K, Recall@K, MRR, faithfulness, and citation accuracy.\n    \\item Enforced production reliability via 116 backend pytest tests, 21 Playwright E2E specs, Prometheus metrics, and correlation-ID tracing across ingestion, chat, and review workflows.\n\\end{itemize}\n\n\\projheader{Fine-Tune, Optimize \\& Serve a Small Language Model}{}{PyTorch, LoRA, QLoRA}\n\\begin{itemize}\n    \\item Implemented scaled dot-product self-attention from scratch in PyTorch with deterministic pytest unit assertions verifying mask shapes, numerical stability, and gradient propagation.\n    \\item Fine-tuned pretrained open-weights language models via LoRA, QLoRA, and PEFT with bitsandbytes 4-bit quantization, benchmarking zero-shot, few-shot, and adapted evaluation splits.\n    \\item Profiled quantized versus FP16 variants across inference latency, token throughput, and VRAM footprint, logging hyperparameters, evaluation artifacts, and failure modes in MLflow.\n    \\item Containerized a FastAPI inference service in Docker with CI/CD quality gates and optional vLLM serving, ensuring schema-validated outputs under automated regression tests.\n\\end{itemize}\n\n\\section*{Experience}\n\\textbf{Data Analyst Intern} \\hfill \\textbf{4 Months}\n\\vspace{-2pt}\n\\begin{itemize}[topsep=0pt,itemsep=0.5pt]\n    \\item Executed data cleaning, multi-table dataset merges, and structured analytical reporting using SAS and PROC SQL.\n\\end{itemize}\n\n\\section*{Open Source Contributions}\n\\textbf{OpenHands:}\n\\vspace{-2pt}\n\\begin{itemize}[topsep=0pt,itemsep=0.5pt]\n    \\item Contributed a feature enabling newly added secrets to apply to active conversations without restarting; updated API and CI workflows.\n\\end{itemize}\n\\textbf{Apache HugeGraph Computer:}\n\\vspace{-2pt}\n\\begin{itemize}[topsep=0pt,itemsep=0.5pt]\n    \\item Contributed to incremental Rust modernization in graph-computing infrastructure and collaborated with maintainers through reviews.\n\\end{itemize}\n\\textbf{OpenTelemetry:}\n\\vspace{-2pt}\n\\begin{itemize}[topsep=0pt,itemsep=0.5pt]\n    \\item Contributed a Solaris/AMD64 platform configuration update involving repository configuration and CI workflows.\n\\end{itemize}\n\n\\section*{Education}\n\\textbf{Alliance University} \\hfill \\textbf{2023--2027}\\\\\nB.Tech, Computer Science \\& Engineering (AI \\& ML) \\hfill \\textbf{CGPA: 8.43/10}\n\n\\section*{Achievements}\n\\textbf{Airtribe AI Agent Hackathon:} Winner / Shortlisted for an AI agent-based solution using ElevenLabs, demonstrating innovation and problem-solving.\\\\[2pt]\n\\textbf{LeetCode \\& Technical Events:} Solved 320+ data structures and algorithms problems on LeetCode in Java, strengthening debugging and optimization fundamentals.\n\n\\end{document}\n",
-      "pdf_filename": "",
-      "tailored_pdf_filename": "Accenture_in_India_AI_ML_Computational_Science_Analyst_de744a3b9b.pdf",
-      "tailored_pdf_path": "tailored_resumes/Accenture_in_India_AI_ML_Computational_Science_Analyst_de744a3b9b.pdf",
-      "pdf_pages": 1,
-      "application_status": "Pending"
-    },
-    {
-      "job_id": "60b2ca4e41",
-      "run_id": "20261224T212312Z",
-      "window_label": "8:00 PM \u2013 10:00 PM IST (10:00 PM Slot, Last 2h)",
-      "title": "Core Platform Engineer",
-      "company": "Playo",
-      "location": "Bengaluru, Karnataka, India",
-      "employment_type": "Internship / Entry",
-      "ppo_eligible": false,
-      "applicants_label": "159 applicants",
-      "applicants_estimate": 159,
-      "source_platform": "LinkedIn Jobs (6.9h Live)",
-      "watchlist_match": false,
-      "application_url": "https://in.linkedin.com/jobs/view/core-platform-engineer-at-playo-4505203343",
-      "normalized_url": "https://in.linkedin.com/jobs/view/core-platform-engineer-at-playo-4505203343",
-      "track_code": "FDE",
-      "track_label": "Forward-Deployed / Full-Stack AI Engineering",
-      "description": "About Us: Playo is a global sports community with more than 5 million users in five countries. The app covers more than 50 sports and helps players find others to play with, join games, book courts and connect with coaches. Venue partners use Playo to manage court availability, bookings and memberships. The Opportunity You\u2019ll help run the AWS platform behind Playo\u2019s bookings, payments and game discovery. One project might be writing a Python smoke test that flags booking API errors during an ECS rollout. With support from experienced engineers, you\u2019ll take changes through code review and deployment, then use logs and metrics to confirm they\u2019re working in production. Roles and Responsibilities Deploy and support Dockerised Node.js and Python services on AWS ECS. Update task definitions, verify rollouts, and help troubleshoot deployment or scaling issues. Write Python scripts and internal tools for deployment checks and routine operations. Improve Grafana dashboards, Loki log queries, and Prometheus alerts. Investigate incidents with the team, contribute fixes, and update recovery runbooks. Help define and track service-level indicators and objectives (SLIs and SLOs). Requirements 1+ years of experience in platform engineering, DevOps, site reliability engineering, or backend engineering, including hands-on work deploying or supporting a service on AWS. Ability to write and debug Python scripts and work with Linux and Git. Hands-on experience building or running Docker containers. Ability to use application logs and metrics to investigate service issues. A genuine passion for sports and fitness. You can draw on your own experience playing, training, coaching or organising games to explain what helps people get active and keep playing. Good to Have Exposure to AWS ECS, CI/CD pipelines, or supporting Node.js services. Familiarity with Grafana, Loki, Prometheus, PromQL, or error budgets. Next Steps Send your r\u00e9sum\u00e9 to careers@playo.co with \u201c Core Platform Engineer \u201d in the subject. In a few lines, tell us about something you deployed, automated, or helped troubleshoot.\nJob Criteria: Seniority level: Entry level | Employment type: Full-time | Industries: Technology, Information and Internet",
-      "technical_skills": [],
-      "posted_at_iso": "2026-12-24T15:23:12.711373+00:00",
-      "posted_age_label": "6 hours ago",
-      "alerted_at": "2026-12-24T21:23:12.711373+00:00",
-      "eligible": true,
-      "eligibility": {
-        "eligible": true,
-        "status": "UNCLEAR",
-        "checks": {
-          "graduation_year": {
-            "status": "UNCLEAR",
-            "ok": true,
-            "required": "Not explicitly stated in JD",
-            "candidate": "2027 (CGPA 8.43/10)",
-            "reason": "Graduation batch / CGPA not explicitly stated; verify 2027 batch compatibility"
-          },
-          "degree": {
-            "status": "UNCLEAR",
-            "ok": true,
-            "required": "Not explicitly stated in JD",
-            "candidate": "B.Tech in Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
-            "reason": "No explicit degree criterion stated; candidate pursuing B.Tech in Computer Science and Engineering (Artificial Intelligence and Machine Learning)"
-          },
-          "experience": {
-            "status": "PASS",
-            "ok": true,
-            "required": "Intern / Fresher / Early-career / 0-1 YOE",
-            "candidate": "0-1 YOE (4-month Data Analyst internship / 2027 fresher)",
-            "reason": "Matches candidate experience (2027 fresher + 4-month Data Analyst internship)"
-          },
-          "location": {
-            "status": "PASS",
-            "ok": true,
-            "required": "Bengaluru, Karnataka, India",
-            "candidate": "Bengaluru (On-site/Hybrid) or Remote (India/Worldwide)",
-            "reason": "Matches candidate location (Bengaluru, Karnataka, India)"
-          },
-          "availability": {
-            "status": "UNCLEAR",
-            "ok": true,
-            "required": "Joining timeline / availability not explicitly stated",
-            "candidate": "Final-year B.Tech student (graduating 2027); available immediately with college NOC",
-            "reason": "Confirm start date, duration, college NOC acceptance, and paid compensation"
-          }
-        },
-        "flags": []
-      },
-      "requirements_file": "tailored_resumes/Playo_Core_Platform_Engineer_60b2ca4e41.requirements.json",
-      "ats_report": {
-        "score": 46.8,
-        "earned_weight": 14.5,
-        "total_weight": 31,
-        "must_count": 10,
-        "nice_count": 1,
-        "counts": {
-          "full_1_0": 5,
+          "full_1_0": 4,
           "half_0_5": 1,
-          "zero_0": 5
+          "zero_0": 4
         },
         "formula": "100 x sum(weight x credit) / sum(weight)",
         "computed_from": "pdftotext",
-        "requirements_file": "tailored_resumes/Playo_Core_Platform_Engineer_60b2ca4e41.requirements.json",
+        "requirements_file": "tailored_resumes/101_Innovations_Software_Development_a5d1e7e00f.requirements.json",
         "rows": [
           {
-            "requirement": "prometheus",
-            "display": "Prometheus",
+            "requirement": "software testing",
+            "alternatives": [
+              "software testing"
+            ],
+            "matched_alternative": "software testing",
+            "display": "Software Testing",
             "tier": "MUST",
             "weight": 3,
             "credit": 1.0,
             "weighted_credit": 3.0,
             "proof_section": "Project Bullet",
-            "proof_line": "\u2022 Enforced production reliability via 116 backend pytest tests, 21 Playwright E2E specs, Redis rate limiting, Prometheus metrics, and correlation-ID request tracing."
+            "proof_line": "\u2022 Automated hourly GitHub Actions workflows and verified retry/notification paths with pytest and pytest-mock suites."
           },
           {
-            "requirement": "backend",
-            "display": "Backend Development",
-            "tier": "MUST",
-            "weight": 3,
-            "credit": 1.0,
-            "weighted_credit": 3.0,
-            "proof_section": "Project Bullet",
-            "proof_line": "\u2022 Connected backend services to React + TypeScript dashboards with Pydantic schema enforcement and pytest integration suites validating end-to-end query safety."
-          },
-          {
-            "requirement": "grafana",
-            "display": "Grafana",
+            "requirement": "javascript",
+            "alternatives": [
+              "javascript"
+            ],
+            "matched_alternative": "",
+            "display": "JavaScript",
             "tier": "MUST",
             "weight": 3,
             "credit": 0.0,
@@ -1002,6 +129,10 @@
           },
           {
             "requirement": "node.js",
+            "alternatives": [
+              "node.js"
+            ],
+            "matched_alternative": "",
             "display": "Node.js",
             "tier": "MUST",
             "weight": 3,
@@ -1011,28 +142,26 @@
             "proof_line": "\u2014 (not found in PDF)"
           },
           {
-            "requirement": "docker",
-            "display": "Docker",
-            "tier": "MUST",
-            "weight": 3,
-            "credit": 1.0,
-            "weighted_credit": 3.0,
-            "proof_section": "Project Bullet",
-            "proof_line": "\u2022 Containerized backend and frontend services using Docker Compose with automated CI pipeline gates on GitHub Actions."
-          },
-          {
             "requirement": "python",
+            "alternatives": [
+              "python"
+            ],
+            "matched_alternative": "python",
             "display": "Python",
             "tier": "MUST",
             "weight": 3,
             "credit": 1.0,
             "weighted_credit": 3.0,
             "proof_section": "Project Bullet",
-            "proof_line": "\u2022 Built batch ingestion connectors in Python and FastAPI consolidating spreadsheets, PostgreSQL tables, and external REST APIs into normalized enterprise schemas."
+            "proof_line": "\u2022 Built a modular deep learning framework in Python and NumPy featuring computation graphs, reverse-mode autograd, broadcasting-aware tensor operations, and gradient accumulation."
           },
           {
-            "requirement": "linux",
-            "display": "Linux",
+            "requirement": "mysql",
+            "alternatives": [
+              "mysql"
+            ],
+            "matched_alternative": "",
+            "display": "MySQL",
             "tier": "MUST",
             "weight": 3,
             "credit": 0.0,
@@ -1041,28 +170,40 @@
             "proof_line": "\u2014 (not found in PDF)"
           },
           {
-            "requirement": "aws",
-            "display": "AWS",
-            "tier": "MUST",
-            "weight": 3,
-            "credit": 0.0,
-            "weighted_credit": 0.0,
-            "proof_section": "Missing",
-            "proof_line": "\u2014 (not found in PDF)"
-          },
-          {
-            "requirement": "git",
-            "display": "Git",
+            "requirement": "java",
+            "alternatives": [
+              "java"
+            ],
+            "matched_alternative": "java",
+            "display": "Java",
             "tier": "MUST",
             "weight": 3,
             "credit": 0.5,
             "weighted_credit": 1.5,
             "proof_section": "Technical Skills",
-            "proof_line": "Cloud, DevOps & Testing: Docker, Docker Compose, CI/CD, Prometheus, Git Worktree, Git, GitHub Actions, OpenTelemetry, pytest, Playwright"
+            "proof_line": "Programming: Python, Java, SQL, TypeScript, SAS"
           },
           {
-            "requirement": "ecs",
-            "display": "AWS ECS",
+            "requirement": "data analysis",
+            "alternatives": [
+              "data analysis"
+            ],
+            "matched_alternative": "data analysis",
+            "display": "Data Analysis",
+            "tier": "MUST",
+            "weight": 3,
+            "credit": 1.0,
+            "weighted_credit": 3.0,
+            "proof_section": "Experience Bullet",
+            "proof_line": "\u2022 Executed data cleaning, multi-table dataset merges, and structured analytical reporting using SAS and PROC SQL."
+          },
+          {
+            "requirement": "excel",
+            "alternatives": [
+              "excel"
+            ],
+            "matched_alternative": "",
+            "display": "Excel",
             "tier": "MUST",
             "weight": 3,
             "credit": 0.0,
@@ -1071,188 +212,180 @@
             "proof_line": "\u2014 (not found in PDF)"
           },
           {
-            "requirement": "ci/cd",
-            "display": "CI/CD",
-            "tier": "NICE",
-            "weight": 1,
+            "requirement": "api",
+            "alternatives": [
+              "api"
+            ],
+            "matched_alternative": "api",
+            "display": "API Integration",
+            "tier": "MUST",
+            "weight": 3,
             "credit": 1.0,
-            "weighted_credit": 1.0,
+            "weighted_credit": 3.0,
             "proof_section": "Project Bullet",
-            "proof_line": "\u2022 Containerized backend and frontend services using Docker Compose with automated CI pipeline gates on GitHub Actions."
+            "proof_line": "\u2022 Built ingestion pipelines in Python and FastAPI consolidating spreadsheets, REST APIs, and SQL tables into normalized PostgreSQL analytical schemas."
           }
         ]
       },
       "requirements_report": {
-        "total_requirements": 11,
+        "total_requirements": 9,
         "matched": [
-          {
-            "requirement": "prometheus",
-            "display": "Prometheus",
-            "priority": "responsibility",
-            "evidence": "Projects: \u2022 Enforced production reliability via 116 backend pytest tests, 21 Playwright E2E specs, Redis rate limiting, Prometheus | Technical Skills: Cloud, DevOps & Testing: Docker, Docker Compose, CI/CD, Prometheus, Git Worktree, Git, GitHub Actions, OpenTelemetry, pytest, Playwr..."
-          },
-          {
-            "requirement": "backend",
-            "display": "Backend Development",
-            "priority": "responsibility",
-            "evidence": "Projects: \u2022 Connected backend services to React + TypeScript dashboards with Pydantic schema enforcement and pytest integration | Technical Skills: Backend & Frontend: FastAPI, React, Next.js, Tailwind CSS, REST APIs, Pydantic v2, SQLAlchemy, OAuth, JWT, RBAC"
-          },
-          {
-            "requirement": "docker",
-            "display": "Docker",
-            "priority": "responsibility",
-            "evidence": "Projects: \u2022 Containerized backend and frontend services using Docker Compose with automated CI pipeline gates on GitHub Actions. | Technical Skills: Cloud, DevOps & Testing: Docker, Docker Compose, CI/CD, Prometheus, Git Worktree, Git, GitHub Actions, OpenTelemetry, pytest, Playwr..."
-          },
           {
             "requirement": "python",
             "display": "Python",
-            "priority": "responsibility",
-            "evidence": "Projects: Python, FastAPI, PostgreSQL, REST APIs | Technical Skills: Programming: Python, TypeScript, Java, SQL, SAS"
+            "priority": "required",
+            "evidence": "Projects: Python, Pydantic | Technical Skills: Programming: Python, Java, SQL, TypeScript, SAS"
           },
           {
-            "requirement": "git",
-            "display": "Git",
-            "priority": "responsibility",
-            "evidence": "Technical Skills: Cloud, DevOps & Testing: Docker, Docker Compose, CI/CD, Prometheus, Git Worktree, Git, GitHub Actions, OpenTelemetry, pytest, Playwr..."
+            "requirement": "java",
+            "display": "Java",
+            "priority": "required",
+            "evidence": "Achievements: LeetCode & Technical Events: Solved 320+ data structures and algorithms problems on LeetCode in Java, strengthening | Technical Skills: Programming: Python, Java, SQL, TypeScript, SAS"
           },
           {
-            "requirement": "ci/cd",
-            "display": "CI/CD",
-            "priority": "preferred",
-            "evidence": "Technical Skills: Cloud, DevOps & Testing: Docker, Docker Compose, CI/CD, Prometheus, Git Worktree, Git, GitHub Actions, OpenTelemetry, pytest, Playwr..."
+            "requirement": "api",
+            "display": "API Integration",
+            "priority": "responsibility",
+            "evidence": "Projects: \u2022 Built ingestion pipelines in Python and FastAPI consolidating spreadsheets, REST APIs, and SQL tables into normalized | Open Source Contributions: \u2022 Contributed a feature enabling newly added secrets to apply to active conversations without restarting; updated API and"
           }
         ],
         "partially_matched": [
           {
-            "requirement": "grafana",
-            "display": "Grafana",
-            "priority": "responsibility",
+            "requirement": "software testing",
+            "display": "Software Testing",
+            "priority": "required",
             "adjacent_skills": [
-              "prometheus",
-              "opentelemetry",
-              "observability"
+              "pytest",
+              "playwright",
+              "qa"
             ],
-            "evidence": "Metrics and tracing instrumentation via Prometheus, OpenTelemetry, and Logfire (not Grafana). [Projects: \u2022 Enforced production reliability via 116 backend pytest tests, 21 Playwright E2E specs, Redis rate limiting, Prometheus | Technical Skills: Cloud, DevOps & Testing: Docker, Docker Compose, CI/CD, Prometheus, Git Worktree, Git, GitHub Actions, OpenTelemetry, pytest, Playwr...]"
+            "evidence": "Full-stack QA suites (QualityGate, Support Copilot: 116 pytest tests, 21 Playwright E2E specs, mutmut, k6). [Projects: \u2022 Automated hourly GitHub Actions workflows and verified retry/notification paths with pytest and pytest-mock suites. | Technical Skills: Cloud, DevOps & Testing: Docker, GitHub Actions, CI/CD, MLflow, Prometheus, OpenTelemetry, Playwright, pytest, Git]"
+          },
+          {
+            "requirement": "javascript",
+            "display": "JavaScript",
+            "priority": "required",
+            "adjacent_skills": [
+              "typescript",
+              "react",
+              "next.js"
+            ],
+            "evidence": "Frontend engineering in TypeScript, React, and Next.js (strictly typed superset of JS). [Projects: \u2022 Delivered interactive React + TypeScript analytics dashboards backed by pytest API and SQL reconciliation suites. | Technical Skills: Programming: Python, Java, SQL, TypeScript, SAS]"
           },
           {
             "requirement": "node.js",
             "display": "Node.js",
-            "priority": "responsibility",
+            "priority": "required",
             "adjacent_skills": [
               "fastapi",
               "typescript",
               "react"
             ],
-            "evidence": "Production backend APIs in Python/FastAPI and TypeScript/React/Next.js frontend (not Node.js backend). [Projects: Python, FastAPI, PostgreSQL, REST APIs | Technical Skills: Backend & Frontend: FastAPI, React, Next.js, Tailwind CSS, REST APIs, Pydantic v2, SQLAlchemy, OAuth, JWT, RBAC]"
+            "evidence": "Production backend APIs in Python/FastAPI and TypeScript/React/Next.js frontend (not Node.js backend). [Projects: Python, FastAPI, PostgreSQL, Pandas | Technical Skills: Backend & APIs: FastAPI, REST APIs, React, Pydantic v2, SQLAlchemy, Sentence Transformers, Quantization, bitsandbytes]"
           },
           {
-            "requirement": "aws",
-            "display": "AWS",
+            "requirement": "mysql",
+            "display": "MySQL",
+            "priority": "required",
+            "adjacent_skills": [
+              "postgresql",
+              "sql",
+              "sqlite"
+            ],
+            "evidence": "Relational SQL, CTEs, star-schema modeling, and migrations in PostgreSQL and SQLite (not MySQL). [Projects: Python, FastAPI, PostgreSQL, Pandas | Technical Skills: Databases: PostgreSQL, Qdrant, Redis, SQLite, Alembic Migrations]"
+          },
+          {
+            "requirement": "data analysis",
+            "display": "Data Analysis",
             "priority": "responsibility",
             "adjacent_skills": [
-              "docker",
-              "ci/cd",
-              "github actions"
+              "data analysis"
             ],
-            "evidence": "Containerized deployment via Docker, Docker Compose, GitHub Actions CI/CD, and Vercel (no verified AWS production stack). [Projects: \u2022 Containerized backend and frontend services using Docker Compose with automated CI pipeline gates on GitHub Actions. | Technical Skills: Cloud, DevOps & Testing: Docker, Docker Compose, CI/CD, Prometheus, Git Worktree, Git, GitHub Actions, OpenTelemetry, pytest, Playwr...]"
-          }
-        ],
-        "missing": [
-          {
-            "requirement": "linux",
-            "display": "Linux",
-            "priority": "responsibility",
-            "evidence": "Not present in master profile (candidate_profile.json / project_pool.json); omitted from resume to prevent fabrication."
+            "evidence": "Verified in master profile (project_pool.json / candidate_profile.json) outside the top selected projects on this 1-page cut."
           },
           {
-            "requirement": "ecs",
-            "display": "AWS ECS",
+            "requirement": "excel",
+            "display": "Excel",
             "priority": "responsibility",
-            "evidence": "Not present in master profile (candidate_profile.json / project_pool.json); omitted from resume to prevent fabrication."
+            "adjacent_skills": [
+              "pandas",
+              "power bi",
+              "sql"
+            ],
+            "evidence": "Spreadsheet ingestion, Pandas analysis, Power BI dashboards, and XLSX/PDF exports in CampusPlacementAI (not advanced Excel/VBA). [Projects: Python, FastAPI, PostgreSQL, Pandas]"
           }
         ],
+        "missing": [],
         "counts": {
-          "matched": 6,
-          "partially_matched": 3,
-          "missing": 2
+          "matched": 3,
+          "partially_matched": 6,
+          "missing": 0
         },
-        "summary_text": "Matched: 6 | Partially Matched: 3 | Missing: 2 (Total: 11)"
+        "summary_text": "Matched: 3 | Partially Matched: 6 | Missing: 0 (Total: 9)"
       },
-      "base_ats_score": 46.8,
-      "ats_score": 46.8,
-      "jd_coverage_pct": 40,
-      "verified_match_pct": 100,
-      "raw_jd_keyword_count": 11,
+      "base_ats_score": 50.0,
+      "ats_score": 50.0,
+      "jd_coverage_pct": 20,
+      "verified_match_pct": 60,
+      "raw_jd_keyword_count": 9,
       "jd_denominator_used": 15,
       "ats_target_floor": 80.0,
       "meets_jd_sanity_gate": false,
       "unowned_missing_keywords": [
-        "grafana",
+        "javascript",
         "node.js",
-        "linux",
-        "aws",
-        "ecs"
+        "mysql",
+        "excel"
       ],
       "meets_80_gate": false,
       "ats_gate_status": "below_80_floor",
       "ready_for_apply": false,
       "synonym_alignment_retries": 0,
       "matched_keywords": [
-        "prometheus",
-        "backend",
-        "docker",
+        "software testing",
         "python",
-        "ci/cd"
+        "data analysis",
+        "api"
       ],
       "partially_matched_keywords": [
-        "git"
+        "java"
       ],
       "missing_keywords": [
-        "grafana",
+        "javascript",
         "node.js",
-        "linux",
-        "aws",
-        "ecs"
+        "mysql",
+        "excel"
       ],
       "section_coverage": {
-        "summary_keywords": [
-          "python"
-        ],
+        "summary_keywords": [],
         "skills_keywords": [
-          "prometheus",
-          "backend",
-          "docker",
           "python",
-          "git",
-          "ci/cd"
+          "java",
+          "api"
         ],
         "projects_keywords": [
-          "prometheus",
-          "backend",
-          "docker",
-          "python"
+          "python",
+          "api"
         ],
         "experience_keywords": [],
         "skills_and_projects_verified": [
-          "prometheus",
-          "backend",
-          "docker",
-          "python"
+          "python",
+          "api"
         ],
-        "all_summary_pct": 9,
-        "all_skills_pct": 55,
-        "all_projects_pct": 36,
-        "summary_verified_pct": 17,
-        "skills_verified_pct": 100,
-        "projects_verified_pct": 67,
-        "skills_and_projects_verified_pct": 67
+        "all_summary_pct": 0,
+        "all_skills_pct": 33,
+        "all_projects_pct": 22,
+        "summary_verified_pct": 0,
+        "skills_verified_pct": 60,
+        "projects_verified_pct": 40,
+        "skills_and_projects_verified_pct": 40
       },
-      "pdf_download_url": "https://KHARSHAVARDHAN-eng.github.io/job-automator-dashboard/tailored_resumes/Playo_Core_Platform_Engineer_60b2ca4e41.pdf",
-      "pdf_view_url": "https://KHARSHAVARDHAN-eng.github.io/job-automator-dashboard/tailored_resumes/Playo_Core_Platform_Engineer_60b2ca4e41.pdf?view=1",
-      "latex_code": "\\documentclass[10pt,a4paper]{article}\n\\usepackage[top=0.42in,bottom=0.42in,left=0.48in,right=0.48in]{geometry}\n\\usepackage{enumitem}\n\\usepackage{titlesec}\n\\usepackage{hyperref}\n\\ifdefined\\XeTeXrevision\n  \\usepackage{fontspec}\n  \\setmainfont{lmroman10-regular.otf}[\n    BoldFont=lmroman10-bold.otf,\n    ItalicFont=lmroman10-italic.otf,\n    BoldItalicFont=lmroman10-bolditalic.otf,\n    Ligatures={TeX,NoCommon}\n  ]\n  \\setmonofont{lmmono10-regular.otf}[Scale=0.92]\n\\else\n  \\usepackage{lmodern}\n  \\usepackage[T1]{fontenc}\n  \\input{glyphtounicode}\n  \\pdfgentounicode=1\n\\fi\n\n\\hypersetup{colorlinks=true, urlcolor=black}\n\\pagestyle{empty}\n\\emergencystretch=2em\n\\hyphenpenalty=5000\n\\exhyphenpenalty=5000\n\\setlength{\\parindent}{0pt}\n\\setlength{\\parskip}{0pt}\n\\AtBeginDocument{\\fontsize{9.5pt}{11.2pt}\\selectfont}\n\n\\titleformat{\\section}{\\bfseries\\normalsize\\uppercase}{}{0pt}{}[\\titlerule]\n\\titlespacing*{\\section}{0pt}{5pt plus 1fill}{2.5pt}\n\\setlist[itemize]{leftmargin=14pt, itemsep=1.2pt, topsep=2pt, parsep=0pt, partopsep=0pt}\n\\newcommand{\\projheader}[3]{\\noindent\\textbf{#1} \\hfill \\if\\relax\\detokenize{#2}\\relax\\textit{#3}\\else\\href{#2}{\\textit{#3}}\\fi}\n\n\\begin{document}\n\n\\begin{center}\n    {\\Large \\textbf{K HARSHAVARDHAN}}\\\\[-1pt]\n    +91-6363983252 \\quad -- \\quad \\href{mailto:kharshavardhanBTECH23@ced.alliance.edu.in}{kharshavardhanBTECH23@ced.alliance.edu.in} \\quad -- \\quad \\href{mailto:harshahvk2005@gmail.com}{harshahvk2005@gmail.com}\\\\[-1pt]\n    LinkedIn: \\href{https://www.linkedin.com/in/harshavardhan-katabatthina/}{linkedin.com/in/harshavardhan-katabatthina} \\quad -- \\quad GitHub: \\href{https://github.com/KHARSHAVARDHAN-eng}{github.com/KHARSHAVARDHAN-eng}\n\\end{center}\n\n\\section*{Professional Summary}\nFinal-year B.Tech Computer Science and Engineering (AI \\& ML) candidate at Alliance University (CGPA 8.43) targeting Core Platform Engineer at Playo with focus on scalable software engineering and REST API systems. Experienced shipping RAG copilots, analytics engines, and multi-tenant platforms with Python, TypeScript, FastAPI, React, Qdrant, LangChain, and PostgreSQL, backed by systematic pytest and Playwright testing.\n\n\\section*{Technical Skills}\n\\textbf{Programming:} Python, TypeScript, Java, SQL, SAS\\\\\n\\textbf{AI \\& ML:} RAG, LangChain, LangGraph, FastMCP, Pydantic AI, Sentence Transformers, Hugging Face, Qdrant, Tool Calling\\\\\n\\textbf{Backend \\& Frontend:} FastAPI, React, Next.js, Tailwind CSS, REST APIs, Pydantic v2, SQLAlchemy, OAuth, JWT, RBAC\\\\\n\\textbf{Databases:} PostgreSQL, Qdrant, Redis, SQLite, Alembic, Pandas, Data Validation, Reconciliation\\\\\n\\textbf{Cloud, DevOps \\& Testing:} Docker, Docker Compose, CI/CD, Prometheus, Git Worktree, Git, GitHub Actions, OpenTelemetry, pytest, Playwright\n\n\\section*{Projects}\n\\projheader{Data Integration \\& NL Analytics}{https://github.com/KHARSHAVARDHAN-eng/Data-Integration-and-Natural-Language-Analytics-Platform}{Python, FastAPI, PostgreSQL, REST APIs}\n\\begin{itemize}\n    \\item Built batch ingestion connectors in Python and FastAPI consolidating spreadsheets, PostgreSQL tables, and external REST APIs into normalized enterprise schemas.\n    \\item Implemented Pandas normalization, schema validation, deduplication, and cross-system reconciliation to resolve identifier mismatches and flag anomalous records.\n    \\item Developed an LLM natural-language-to-SQL engine using LangChain with AST read-only validation, allowlisted tables, and parameterized query execution guards.\n    \\item Connected backend services to React + TypeScript dashboards with Pydantic schema enforcement and pytest integration suites validating end-to-end query safety.\n\\end{itemize}\n\n\\projheader{ProjectHub -- Clean-Architecture PM Platform}{https://github.com/KHARSHAVARDHAN-eng/ProjectHub}{FastAPI, React}\n\\begin{itemize}\n    \\item Engineered a full-stack project management platform in FastAPI and React following Clean Architecture separation across OpenAPI routers, transactional services, and repository layers.\n    \\item Containerized backend and frontend services using Docker Compose with automated CI pipeline gates on GitHub Actions.\n\\end{itemize}\n\n\\projheader{Support Copilot}{https://github.com/KHARSHAVARDHAN-eng/Support-Copilot-with-Evals-and-Human-Approval}{FastAPI, React, TypeScript, LangChain}\n\\begin{itemize}\n    \\item Architected a full-stack enterprise RAG platform in FastAPI, React, TypeScript, and LangChain, indexing PDF, DOCX, and TXT docs into Qdrant vector collections with cosine similarity and source citations.\n    \\item Designed multi-tenant PostgreSQL schemas via Alembic migrations with Argon2id/JWT RBAC, human-in-the-loop escalation queues, uncertainty scoring, and immutable approval audit logs.\n    \\item Built a continuous RAG evaluation harness of 105 benchmark cases across 15 categories to quantify Precision@K, Recall@K, MRR, faithfulness, and citation accuracy.\n    \\item Enforced production reliability via 116 backend pytest tests, 21 Playwright E2E specs, Redis rate limiting, Prometheus metrics, and correlation-ID request tracing.\n\\end{itemize}\n\n\\section*{Experience}\n\\textbf{Data Analyst Intern} \\hfill \\textbf{4 Months}\n\\vspace{-2pt}\n\\begin{itemize}[topsep=0pt,itemsep=0.5pt]\n    \\item Executed data cleaning, multi-table dataset merges, and structured analytical reporting using SAS and PROC SQL.\n\\end{itemize}\n\n\\section*{Open Source Contributions}\n\\textbf{OpenHands:}\n\\vspace{-2pt}\n\\begin{itemize}[topsep=0pt,itemsep=0.5pt]\n    \\item Contributed a feature enabling newly added secrets to apply to active conversations without restarting; updated API and CI workflows.\n\\end{itemize}\n\\textbf{Apache HugeGraph Computer:}\n\\vspace{-2pt}\n\\begin{itemize}[topsep=0pt,itemsep=0.5pt]\n    \\item Contributed to incremental Rust modernization in graph-computing infrastructure and collaborated with maintainers through reviews.\n\\end{itemize}\n\\textbf{OpenTelemetry:}\n\\vspace{-2pt}\n\\begin{itemize}[topsep=0pt,itemsep=0.5pt]\n    \\item Contributed a Solaris/AMD64 platform configuration update involving repository configuration and CI workflows.\n\\end{itemize}\n\n\\section*{Education}\n\\textbf{Alliance University} \\hfill \\textbf{2023--2027}\\\\\nB.Tech, Computer Science \\& Engineering (AI \\& ML) \\hfill \\textbf{CGPA: 8.43/10}\n\n\\section*{Achievements}\n\\textbf{Airtribe AI Agent Hackathon:} Winner / Shortlisted for an AI agent-based solution using ElevenLabs, demonstrating innovation and problem-solving.\\\\[2pt]\n\\textbf{LeetCode \\& Technical Events:} Solved 320+ data structures and algorithms problems on LeetCode in Java, strengthening debugging and optimization fundamentals.\n\n\\end{document}\n",
+      "pdf_download_url": "https://KHARSHAVARDHAN-eng.github.io/job-automator-dashboard/tailored_resumes/101_Innovations_Software_Development_a5d1e7e00f.pdf",
+      "pdf_view_url": "https://KHARSHAVARDHAN-eng.github.io/job-automator-dashboard/tailored_resumes/101_Innovations_Software_Development_a5d1e7e00f.pdf?view=1",
+      "latex_code": "\\documentclass[10pt,a4paper]{article}\n\\usepackage[top=0.42in,bottom=0.42in,left=0.48in,right=0.48in]{geometry}\n\\usepackage{enumitem}\n\\usepackage{titlesec}\n\\usepackage{hyperref}\n\\ifdefined\\XeTeXrevision\n  \\usepackage{fontspec}\n  \\setmainfont{lmroman10-regular.otf}[\n    BoldFont=lmroman10-bold.otf,\n    ItalicFont=lmroman10-italic.otf,\n    BoldItalicFont=lmroman10-bolditalic.otf,\n    Ligatures={TeX,NoCommon}\n  ]\n  \\setmonofont{lmmono10-regular.otf}[Scale=0.92]\n\\else\n  \\usepackage{lmodern}\n  \\usepackage[T1]{fontenc}\n  \\input{glyphtounicode}\n  \\pdfgentounicode=1\n\\fi\n\n\\hypersetup{colorlinks=true, urlcolor=black}\n\\pagestyle{empty}\n\\emergencystretch=2em\n\\hyphenpenalty=5000\n\\exhyphenpenalty=5000\n\\setlength{\\parindent}{0pt}\n\\setlength{\\parskip}{0pt}\n\\AtBeginDocument{\\fontsize{9.5pt}{11.2pt}\\selectfont}\n\n\\titleformat{\\section}{\\bfseries\\normalsize\\uppercase}{}{0pt}{}[\\titlerule]\n\\titlespacing*{\\section}{0pt}{5pt plus 1fill}{2.5pt}\n\\setlist[itemize]{leftmargin=14pt, itemsep=1.2pt, topsep=2pt, parsep=0pt, partopsep=0pt}\n\\newcommand{\\projheader}[3]{\\noindent\\textbf{#1} \\hfill \\if\\relax\\detokenize{#2}\\relax\\textit{#3}\\else\\href{#2}{\\textit{#3}}\\fi}\n\n\\begin{document}\n\n\\begin{center}\n    {\\Large \\textbf{K HARSHAVARDHAN}}\\\\[-1pt]\n    +91-6363983252 \\quad -- \\quad \\href{mailto:kharshavardhanBTECH23@ced.alliance.edu.in}{kharshavardhanBTECH23@ced.alliance.edu.in} \\quad -- \\quad \\href{mailto:harshahvk2005@gmail.com}{harshahvk2005@gmail.com}\\\\[-1pt]\n    LinkedIn: \\href{https://www.linkedin.com/in/harshavardhan-katabatthina/}{linkedin.com/in/harshavardhan-katabatthina} \\quad -- \\quad GitHub: \\href{https://github.com/KHARSHAVARDHAN-eng}{github.com/KHARSHAVARDHAN-eng}\n\\end{center}\n\n\\section*{Professional Summary}\nFinal-year B.Tech CSE (AI \\& ML) student at Alliance University (8.43 CGPA) targeting Software Development at 101 Innovations. Built production RAG copilots, fine-tuned open-weights language models, and automated evaluation suites.\n\n\\section*{Technical Skills}\n\\textbf{Programming:} Python, Java, SQL, TypeScript, SAS\\\\\n\\textbf{AI \\& ML:} PyTorch, Transformers, LoRA, QLoRA, PEFT, Hugging Face, LangChain, LangGraph, RAG, Qdrant, Scikit-learn, vLLM\\\\\n\\textbf{Backend \\& APIs:} FastAPI, REST APIs, React, Pydantic v2, SQLAlchemy, Sentence Transformers, Quantization, bitsandbytes\\\\\n\\textbf{Databases:} PostgreSQL, Qdrant, Redis, SQLite, Alembic Migrations\\\\\n\\textbf{Cloud, DevOps \\& Testing:} Docker, GitHub Actions, CI/CD, MLflow, Prometheus, OpenTelemetry, Playwright, pytest, Git\n\n\\section*{Projects}\n\\projheader{OFF-AUTO -- Scheduled Job Discovery \\& AI Evaluator}{https://github.com/KHARSHAVARDHAN-eng/Off-auto}{Python, Pydantic}\n\\begin{itemize}\n    \\item Engineered a scheduled discovery, LLM match evaluation (\\texttt{google-genai}), and transactional email pipeline with Pydantic schemas and modular discovery, evaluator, and notifier stages.\n    \\item Automated hourly GitHub Actions workflows and verified retry/notification paths with pytest and \\texttt{pytest-mock} suites.\n\\end{itemize}\n\n\\projheader{Mini Deep Learning Training Framework}{}{Python, NumPy, Autograd, CNNs}\n\\begin{itemize}\n    \\item Built a modular deep learning framework in Python and NumPy featuring computation graphs, reverse-mode autograd, broadcasting-aware tensor operations, and gradient accumulation.\n    \\item Implemented dense, 2D convolution, normalization, activation, and cross-entropy loss modules, verifying analytical backward passes against numerical finite-difference gradient checks.\n    \\item Engineered SGD with momentum, Adam optimizers, and batched DataLoader pipelines, training CNN architectures on MNIST with convergence benchmarks matching PyTorch baselines.\n    \\item Automated operator and convergence regression suites in pytest to enforce numerical correctness, loss monotonicity, and deterministic reproducibility across git commits.\n\\end{itemize}\n\n\\projheader{Data Integration \\& NL Analytics}{https://github.com/KHARSHAVARDHAN-eng/Data-Integration-and-Natural-Language-Analytics-Platform}{Python, FastAPI, PostgreSQL, Pandas}\n\\begin{itemize}\n    \\item Built ingestion pipelines in Python and FastAPI consolidating spreadsheets, REST APIs, and SQL tables into normalized PostgreSQL analytical schemas.\n    \\item Engineered Pandas transformation, deduplication, and cross-source reconciliation routines enforcing primary-key integrity and zero metric drift prior to reporting.\n    \\item Developed a LangChain natural-language-to-SQL engine with Qdrant schema retrieval and read-only SQL execution guards.\n    \\item Delivered interactive React + TypeScript analytics dashboards backed by pytest API and SQL reconciliation suites.\n\\end{itemize}\n\n\\section*{Experience}\n\\textbf{Data Analyst Intern} \\hfill \\textbf{4 Months}\n\\vspace{-2pt}\n\\begin{itemize}[topsep=0pt,itemsep=0.5pt]\n    \\item Executed data cleaning, multi-table dataset merges, and structured analytical reporting using SAS and PROC SQL.\n\\end{itemize}\n\n\\section*{Open Source Contributions}\n\\textbf{OpenHands:}\n\\vspace{-2pt}\n\\begin{itemize}[topsep=0pt,itemsep=0.5pt]\n    \\item Contributed a feature enabling newly added secrets to apply to active conversations without restarting; updated API and CI workflows.\n\\end{itemize}\n\\textbf{Apache HugeGraph Computer:}\n\\vspace{-2pt}\n\\begin{itemize}[topsep=0pt,itemsep=0.5pt]\n    \\item Contributed to incremental Rust modernization in graph-computing infrastructure and collaborated with maintainers through reviews.\n\\end{itemize}\n\\textbf{OpenTelemetry:}\n\\vspace{-2pt}\n\\begin{itemize}[topsep=0pt,itemsep=0.5pt]\n    \\item Contributed a Solaris/AMD64 platform configuration update involving repository configuration and CI workflows.\n\\end{itemize}\n\n\\section*{Education}\n\\textbf{Alliance University} \\hfill \\textbf{2023--2027}\\\\\nB.Tech, Computer Science \\& Engineering (AI \\& ML) \\hfill \\textbf{CGPA: 8.43/10}\n\n\\section*{Achievements}\n\\textbf{Airtribe AI Agent Hackathon:} Winner / Shortlisted for an AI agent-based solution using ElevenLabs, demonstrating innovation and problem-solving.\\\\[2pt]\n\\textbf{LeetCode \\& Technical Events:} Solved 320+ data structures and algorithms problems on LeetCode in Java, strengthening debugging and optimization fundamentals.\n\n\\end{document}\n",
       "pdf_filename": "",
-      "tailored_pdf_filename": "Playo_Core_Platform_Engineer_60b2ca4e41.pdf",
-      "tailored_pdf_path": "tailored_resumes/Playo_Core_Platform_Engineer_60b2ca4e41.pdf",
+      "tailored_pdf_filename": "101_Innovations_Software_Development_a5d1e7e00f.pdf",
+      "tailored_pdf_path": "tailored_resumes/101_Innovations_Software_Development_a5d1e7e00f.pdf",
       "pdf_pages": 1,
       "application_status": "Pending"
     }
